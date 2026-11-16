@@ -2,7 +2,7 @@
   {
     "id": "BlenderFoundation.Blender",
     "name": "blender",
-    "version": "5.2.3",
+    "version": "5.3.0",
     "publisher": "Blender Foundation",
     "description": "Free and Open 3D Creation Software",
     "license": "GPL-3.0-or-later",
@@ -17,10 +17,10 @@
       "vfx"
     ],
     "installer": {
-      "url": "https://download.blender.org/release/Blender5.2/blender-5.2.3-windows-x64.msi",
+      "url": "https://download.blender.org/release/Blender5.3/blender-5.3.0-windows-x64.msi",
       "type": "msi",
       "architecture": "x64",
-      "sha256": "A103D4ECE8D9ACFFD2A95C9D8860355B1F209977CC983B4A3D1E1CFB441C8605",
+      "sha256": "3FF4EC8A488BE1148AA2BDB2CB229BE21B8050E75931DA617934CAC254DD726C",
       "silentArgs": "/quiet /norestart"
     }
   },

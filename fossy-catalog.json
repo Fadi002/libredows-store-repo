@@ -1,12 +1,12 @@
 {
   "version": "1.1",
-  "generated": "2026-11-09T10:28:42Z",
+  "generated": "2026-11-16T10:14:07Z",
   "total": 84,
   "apps": [
     {
       "id": "Brave.Brave",
       "name": "Brave",
-      "version": "156.1.98.63",
+      "version": "157.1.99.56",
       "publisher": "Brave Software Inc",
       "description": "Secure, Fast & Private Web Browser with Adblocker",
       "license": "MPL-2.0",
@@ -21,10 +21,10 @@
         "webpage"
       ],
       "installer": {
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.98.63/BraveBrowserStandaloneSilentSetup.exe",
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.99.56/BraveBrowserStandaloneSilentSetup.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "6C139A6915432E72B626CE8566865F12854F744310C19543C498ECFD87D5CFFA",
+        "sha256": "DDABC3923B8E6A0E7B995C1026BFAE8E7C0A82C4ED955AE236ACF57601FC9CA2",
         "silentArgs": "/S"
       },
       "icon": {
@@ -35,7 +35,7 @@
     {
       "id": "LibreWolf.LibreWolf",
       "name": "LibreWolf",
-      "version": "159.0.1-1",
+      "version": "160.0-1",
       "publisher": "LibreWolf",
       "description": "A custom version of Firefox, focused on privacy, security and freedom.",
       "license": "MPL-2.0",
@@ -53,10 +53,10 @@
         "webpage"
       ],
       "installer": {
-        "url": "https://dl.librewolf.net/librewolf/159.0.1-1/librewolf-159.0.1-1-windows-x86_64-setup.exe",
+        "url": "https://dl.librewolf.net/librewolf/160.0-1/librewolf-160.0-1-windows-x86_64-setup.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "8DDAB4E09681E614B36FB2C55A4CD5B41DE7E8C173E21DC25208AD63D199654C",
+        "sha256": "5A4C9D7593DD7F50D616C203E5586E4E31FD99C0D54EEE769C7997DE2BC5DF97",
         "silentArgs": "/S"
       },
       "icon": {
@@ -67,7 +67,7 @@
     {
       "id": "Mozilla.Firefox",
       "name": "Mozilla Firefox (en-US)",
-      "version": "159.0",
+      "version": "160.0",
       "publisher": "Mozilla",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "license": "MPL-2.0",
@@ -84,10 +84,10 @@
         "webpage"
       ],
       "installer": {
-        "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/159.0/win64/en-US/Firefox%20Setup%20159.0.exe",
+        "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0/win64/en-US/Firefox%20Setup%20160.0.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "8776887B79925ABBDD407FCDFE257D8382B54E24BE52A6466426B95A804D6790",
+        "sha256": "8732312EE2D7960C6EA830A4E0D3C0FF5FE0B10856DAB44E2C432FCDEB63FF63",
         "silentArgs": "/S /PreventRebootRequired=true"
       },
       "icon": {
@@ -98,7 +98,7 @@
     {
       "id": "UngoogledChromium.UngoogledChromium",
       "name": "Ungoogled Chromium",
-      "version": "157.0.8103.38-1.1",
+      "version": "157.0.8103.78-1.1",
       "publisher": "ungoogled-software",
       "description": "Windows packaging for ungoogled-chromium",
       "license": "BSD-3-Clause",
@@ -106,7 +106,7 @@
       "category": "Browsers",
       "tags": [],
       "installer": {
-        "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/157.0.8103.38-1.1/ungoogled-chromium_157.0.8103.38-1.1_installer_x64.exe",
+        "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/157.0.8103.78-1.1/ungoogled-chromium_157.0.8103.78-1.1_installer_x64.exe",
         "type": "exe",
         "architecture": "x64",
         "sha256": "",
@@ -153,7 +153,7 @@
     {
       "id": "Element.Element",
       "name": "Element",
-      "version": "1.12.33",
+      "version": "1.12.35",
       "publisher": "Element",
       "description": "Secure collaboration and messaging",
       "license": "AGPL-3.0-only or GPL-3.0-only",
@@ -177,10 +177,10 @@
         "talk"
       ],
       "installer": {
-        "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.33.exe",
+        "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.35.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "9CE1BA82EF244CD3B26333D0673769641676FA3C5477EA8C388ED11F42ED7C20",
+        "sha256": "8064DB8E9B2A5EFF871B56EF063AF4FC751F1058344F108285C33A9BB97BA994",
         "silentArgs": "--silent"
       },
       "icon": {
@@ -219,7 +219,7 @@
     {
       "id": "Mattermost.MattermostDesktop",
       "name": "Mattermost",
-      "version": "6.3.2",
+      "version": "6.4.0",
       "publisher": "Mattermost, Inc.",
       "description": "Access your Mattermost instance with your credentials using the desktop app",
       "license": "Apache-2.0",
@@ -237,10 +237,10 @@
         "working"
       ],
       "installer": {
-        "url": "https://github.com/mattermost/desktop/releases/download/v6.3.2/mattermost-desktop-6.3.2-win-x64.msi",
+        "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-win-x64.msi",
         "type": "msi",
         "architecture": "x64",
-        "sha256": "F468E53A41204DEE816025772934B83416DEE80077B3581DAA81476D55EFDAD8",
+        "sha256": "6E08729149E88091FA79BF29B41BA550F2727E89D6D4E7BC99E2DDC275D9B98B",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -251,7 +251,7 @@
     {
       "id": "Mozilla.Thunderbird",
       "name": "Mozilla Thunderbird (en-US)",
-      "version": "159.0",
+      "version": "160.0",
       "publisher": "Mozilla",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "license": "MPL-2.0",
@@ -262,10 +262,10 @@
         "mail"
       ],
       "installer": {
-        "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/159.0/win64/en-US/Thunderbird%20Setup%20159.0.exe",
+        "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/160.0/win64/en-US/Thunderbird%20Setup%20160.0.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "70EAC5E244F67CB4FBE4386DA20F5287573233FC5139BCF0E8E522B61E4B013E",
+        "sha256": "27C75ECB78609505B1C89E139FA172B634C74EB1B5E823C49AEFEE15286111A0",
         "silentArgs": "/S /PreventRebootRequired=true"
       },
       "icon": {
@@ -276,7 +276,7 @@
     {
       "id": "RocketChat.RocketChat",
       "name": "Rocket.Chat",
-      "version": "4.19.1",
+      "version": "4.19.3",
       "publisher": "Rocket.Chat Support",
       "description": "Rocket.Chat is the leading open source team chat software solution. Free, unlimited and completely customizable with on-premises and SaaS cloud hosting.",
       "license": "MIT",
@@ -294,10 +294,10 @@
         "video-conference"
       ],
       "installer": {
-        "url": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.1/rocketchat-4.19.1-win-x64.exe",
+        "url": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.3/rocketchat-4.19.3-win-x64.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "BE2DBF87357E951952BC8E3ECDF72A3943647B504B16A398C24BB0CD665C2558",
+        "sha256": "3E0A321DC4CD04504D867E900D01ED3C7DC5637AAC9C6AE63F6230AA1EB788D3",
         "silentArgs": "/S"
       },
       "icon": {
@@ -308,7 +308,7 @@
     {
       "id": "BlenderFoundation.Blender",
       "name": "blender",
-      "version": "5.2.3",
+      "version": "5.3.0",
       "publisher": "Blender Foundation",
       "description": "Free and Open 3D Creation Software",
       "license": "GPL-3.0-or-later",
@@ -323,10 +323,10 @@
         "vfx"
       ],
       "installer": {
-        "url": "https://download.blender.org/release/Blender5.2/blender-5.2.3-windows-x64.msi",
+        "url": "https://download.blender.org/release/Blender5.3/blender-5.3.0-windows-x64.msi",
         "type": "msi",
         "architecture": "x64",
-        "sha256": "A103D4ECE8D9ACFFD2A95C9D8860355B1F209977CC983B4A3D1E1CFB441C8605",
+        "sha256": "3FF4EC8A488BE1148AA2BDB2CB229BE21B8050E75931DA617934CAC254DD726C",
         "silentArgs": "/quiet /norestart"
       }
     },
@@ -571,7 +571,7 @@
     {
       "id": "DBeaver.DBeaver.Community",
       "name": "DBeaver",
-      "version": "26.2.0",
+      "version": "26.2.4",
       "publisher": "DBeaver Corp",
       "description": "Free Universal Database Tool",
       "license": "Apache-2.0",
@@ -596,10 +596,10 @@
         "tool"
       ],
       "installer": {
-        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.0/dbeaver-ce-26.2.0-windows-x86_64.exe",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.4/dbeaver-ce-26.2.4-windows-x86_64.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "009E8A99BE478261D09FDEB40AB5EF64BFE1F5FAF79288CAC670164719D921D2",
+        "sha256": "9F50CA4C9F84ABFDC6A27636206183B252A296D31157009418FFD15DB50353F9",
         "silentArgs": "/S"
       },
       "icon": {
@@ -635,7 +635,7 @@
     {
       "id": "GitHub.GitHubDesktop",
       "name": "GitHub Desktop",
-      "version": "3.6.10",
+      "version": "3.6.11",
       "publisher": "GitHub, Inc.",
       "description": "Focus on what matters instead of fighting with Git.",
       "license": "MIT",
@@ -646,10 +646,10 @@
         "github"
       ],
       "installer": {
-        "url": "https://desktop.githubusercontent.com/releases/3.6.10-ffeefe5d/GitHubDesktopSetup-x64.msi",
+        "url": "https://desktop.githubusercontent.com/releases/3.6.11-0102f49a/GitHubDesktopSetup-x64.msi",
         "type": "wix",
         "architecture": "x64",
-        "sha256": "7878E103E3C7870A7DF98CF06550EBE04ADED6BDE5997CB3564F09800122C829",
+        "sha256": "30E8F88B559FD0CEA5A4C3B5F50E0E6D56137405067A70F8FF1CE163D8403487",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -660,7 +660,7 @@
     {
       "id": "GoLang.Go",
       "name": "Go Programming Language",
-      "version": "1.27.3",
+      "version": "1.27.4",
       "publisher": "https://go.dev",
       "description": "An open source programming language that makes it simple to build secure, scalable systems.",
       "license": "BSD-3-Clause",
@@ -674,10 +674,10 @@
         "programming-language"
       ],
       "installer": {
-        "url": "https://go.dev/dl/go1.27.3.windows-amd64.msi",
+        "url": "https://go.dev/dl/go1.27.4.windows-amd64.msi",
         "type": "msi",
         "architecture": "x64",
-        "sha256": "89EC8325F667C674FE1B94A5A88E26932AA12323589881927FF54DA99D4B7FAA",
+        "sha256": "AE9E383A027AC83C227EFD0BE3173BF98BCCFA5D966A206DFF7998F4A3D8449C",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -780,7 +780,7 @@
     {
       "id": "OpenJS.NodeJS.LTS",
       "name": "Node.js (LTS)",
-      "version": "26.13.0",
+      "version": "26.13.1",
       "publisher": "Node.js Foundation",
       "description": "Run JavaScript Everywhere",
       "license": "MIT",
@@ -802,10 +802,10 @@
         "v8"
       ],
       "installer": {
-        "url": "https://nodejs.org/dist/v26.13.0/node-v26.13.0-x64.msi",
+        "url": "https://nodejs.org/dist/v26.13.1/node-v26.13.1-x64.msi",
         "type": "msi",
         "architecture": "x64",
-        "sha256": "0E5EE99C7CBF922887F04AF268E3665990748945336A44956F47CC0DF695B6DF",
+        "sha256": "0398CED8446E119478C724D1AA37C5AFD6AA1A76FCEAB12787EB9714C5ED8B45",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -816,7 +816,7 @@
     {
       "id": "Notepad++.Notepad++",
       "name": "Notepad++",
-      "version": "8.9.9",
+      "version": "8.9.9.1",
       "publisher": "Notepad++ Team",
       "description": "Notepad++ is a free source code editor that supports several languages.",
       "license": "GPL-3.0-or-later",
@@ -832,10 +832,10 @@
         "text-editor"
       ],
       "installer": {
-        "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9/npp.8.9.9.Installer.x64.msi",
+        "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.msi",
         "type": "wix",
         "architecture": "x64",
-        "sha256": "52260E91DD98ADDA3413DE1555E042DEBEBC89615FAB7A9BB0C20E4292491D3C",
+        "sha256": "E3B0607A092CE2604FBDAC027DB2C94915995E8E568EBD226F8C5493C2F61A80",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -845,30 +845,27 @@
     },
     {
       "id": "Python.Python",
-      "name": "Python 3.14",
-      "version": "3.14.10",
+      "name": "Python 3.15",
+      "version": "3.15.2",
       "publisher": "Python Software Foundation",
       "description": "A programming language that lets you work more quickly and integrate your systems more effectively.",
       "license": "PSF-2.0",
       "homepage": "https://www.python.org/",
       "category": "Development",
       "tags": [
-        "9pnrbtzxmb4z",
-        "idna",
         "language",
         "pip3",
         "programming",
         "programming-language",
         "python",
         "python3",
-        "requirescmd",
         "script"
       ],
       "installer": {
-        "url": "https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe",
+        "url": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe",
         "type": "burn",
         "architecture": "x64",
-        "sha256": "92480239264744FE0386A1BD8275786FEFA126E3129E56A68E22B52C73329965",
+        "sha256": "06E225A228191B0F4D1DCF6905FBB21BF9F6970D13A2EC63137AB9BEE76F15AA",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -900,7 +897,7 @@
     {
       "id": "astral-sh.uv",
       "name": "uv",
-      "version": "0.13.7",
+      "version": "0.13.8",
       "publisher": "Astral Software Inc.",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "license": "Apache-2.0 or MIT",
@@ -910,10 +907,10 @@
         "python"
       ],
       "installer": {
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.7/uv-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.8/uv-x86_64-pc-windows-msvc.zip",
         "type": "zip",
         "architecture": "x64",
-        "sha256": "0CDC5B38FE5A8168ED6A25814F5BA43C21D313DD3187314FCCB37B7CEC46E021",
+        "sha256": "529E78A9CEC6CD7E3E014F7ECD8BDA0C113969D4ED0F2EFEEDB85C30943325B8",
         "silentArgs": ""
       },
       "icon": {
@@ -1112,7 +1109,7 @@
     {
       "id": "Rclone.Rclone",
       "name": "Rclone",
-      "version": "1.75.2",
+      "version": "1.76.0",
       "publisher": "Rclone",
       "description": "Rclone (\"rsync for cloud storage\") is a command-line program to sync files and directories to and from different cloud storage providers.",
       "license": "MIT",
@@ -1130,10 +1127,10 @@
         "webdav"
       ],
       "installer": {
-        "url": "https://github.com/rclone/rclone/releases/download/v1.75.2/rclone-v1.75.2-windows-amd64.zip",
+        "url": "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-amd64.zip",
         "type": "zip",
         "architecture": "x64",
-        "sha256": "8A9DB2BAD1DC79A65B3348FD857069598E2AAB7CF4D118B77B1DF23055AFF818",
+        "sha256": "8B4FD2737ADE4E70C057EF4A49DEB7CFFE94B0FB9D7587C189D149823F21A1DC",
         "silentArgs": ""
       },
       "icon": {
@@ -1957,7 +1954,7 @@
     {
       "id": "TorProject.TorBrowser",
       "name": "Tor Browser",
-      "version": "16.0",
+      "version": "16.0.1",
       "publisher": "Tor Project",
       "description": "Protect yourself against tracking, surveillance, and censorship.",
       "license": "MPL-2.0",
@@ -1978,10 +1975,10 @@
         "web-browser"
       ],
       "installer": {
-        "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0/tor-browser-windows-x86_64-portable-16.0.exe",
+        "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-browser-windows-x86_64-portable-16.0.1.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "5BB6B180FF9F37535CC033821B3D94401E44DF159DCE9FFABAF3446B66EC940B",
+        "sha256": "FBEF840BA111409213DEC2291E3594A43B82525545CDEF0490A5750F24F5F232",
         "silentArgs": "/S"
       },
       "icon": {
@@ -2334,7 +2331,7 @@
     {
       "id": "Microsoft.PowerShell",
       "name": "PowerShell",
-      "version": "7.6.9.0",
+      "version": "7.7.0.0",
       "publisher": "Microsoft Corporation",
       "description": "PowerShell is a cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework. PowerShell runs on Windows, Linux, and macOS.",
       "license": "MIT",
@@ -2349,11 +2346,11 @@
         "shell"
       ],
       "installer": {
-        "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.9/PowerShell-7.6.9-win-x64.msi",
-        "type": "wix",
+        "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/PowerShell-7.7.0.msixbundle",
+        "type": "msixbundle",
         "architecture": "x64",
-        "sha256": "50D33C7494AAF82B987CFD4DE3F232D04F91FDD4C0DEECA8A669CCED3E7CF8F9",
-        "silentArgs": "/quiet /norestart"
+        "sha256": "E00C349858C2D273F29485541ECE91617B435ACCDD5E3F156D68D5CB97740022",
+        "silentArgs": ""
       },
       "icon": {
         "file": "icons/microsoft-powershell.png",
@@ -2516,7 +2513,7 @@
     {
       "id": "WinSCP.WinSCP",
       "name": "WinSCP",
-      "version": "6.7",
+      "version": "6.7.1",
       "publisher": "Martin Prikryl",
       "description": "Free SFTP, SCP, S3 and FTP client for Windows",
       "license": "GPL-3.0-or-later",
@@ -2533,10 +2530,10 @@
         "webdav"
       ],
       "installer": {
-        "url": "https://sourceforge.net/projects/winscp/files/WinSCP/6.7/WinSCP-6.7.msi/download",
+        "url": "https://sourceforge.net/projects/winscp/files/WinSCP/6.7.1/WinSCP-6.7.1.msi/download",
         "type": "wix",
         "architecture": "x86",
-        "sha256": "BF69FB2EF3345BA7639F7EE4DCCEAC53198DB9E5644926B39B2853931299E53E",
+        "sha256": "6F13955925447F0714BC8E6DE9E9BE7E59E5352422284C27F4FF0AD9C68CDA6C",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {

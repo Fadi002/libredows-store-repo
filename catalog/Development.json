@@ -2,7 +2,7 @@
   {
     "id": "DBeaver.DBeaver.Community",
     "name": "DBeaver",
-    "version": "26.2.0",
+    "version": "26.2.4",
     "publisher": "DBeaver Corp",
     "description": "Free Universal Database Tool",
     "license": "Apache-2.0",
@@ -27,10 +27,10 @@
       "tool"
     ],
     "installer": {
-      "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.0/dbeaver-ce-26.2.0-windows-x86_64.exe",
+      "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.4/dbeaver-ce-26.2.4-windows-x86_64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "009E8A99BE478261D09FDEB40AB5EF64BFE1F5FAF79288CAC670164719D921D2",
+      "sha256": "9F50CA4C9F84ABFDC6A27636206183B252A296D31157009418FFD15DB50353F9",
       "silentArgs": "/S"
     },
     "icon": {
@@ -66,7 +66,7 @@
   {
     "id": "GitHub.GitHubDesktop",
     "name": "GitHub Desktop",
-    "version": "3.6.10",
+    "version": "3.6.11",
     "publisher": "GitHub, Inc.",
     "description": "Focus on what matters instead of fighting with Git.",
     "license": "MIT",
@@ -77,10 +77,10 @@
       "github"
     ],
     "installer": {
-      "url": "https://desktop.githubusercontent.com/releases/3.6.10-ffeefe5d/GitHubDesktopSetup-x64.msi",
+      "url": "https://desktop.githubusercontent.com/releases/3.6.11-0102f49a/GitHubDesktopSetup-x64.msi",
       "type": "wix",
       "architecture": "x64",
-      "sha256": "7878E103E3C7870A7DF98CF06550EBE04ADED6BDE5997CB3564F09800122C829",
+      "sha256": "30E8F88B559FD0CEA5A4C3B5F50E0E6D56137405067A70F8FF1CE163D8403487",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -91,7 +91,7 @@
   {
     "id": "GoLang.Go",
     "name": "Go Programming Language",
-    "version": "1.27.3",
+    "version": "1.27.4",
     "publisher": "https://go.dev",
     "description": "An open source programming language that makes it simple to build secure, scalable systems.",
     "license": "BSD-3-Clause",
@@ -105,10 +105,10 @@
       "programming-language"
     ],
     "installer": {
-      "url": "https://go.dev/dl/go1.27.3.windows-amd64.msi",
+      "url": "https://go.dev/dl/go1.27.4.windows-amd64.msi",
       "type": "msi",
       "architecture": "x64",
-      "sha256": "89EC8325F667C674FE1B94A5A88E26932AA12323589881927FF54DA99D4B7FAA",
+      "sha256": "AE9E383A027AC83C227EFD0BE3173BF98BCCFA5D966A206DFF7998F4A3D8449C",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -211,7 +211,7 @@
   {
     "id": "OpenJS.NodeJS.LTS",
     "name": "Node.js (LTS)",
-    "version": "26.13.0",
+    "version": "26.13.1",
     "publisher": "Node.js Foundation",
     "description": "Run JavaScript Everywhere",
     "license": "MIT",
@@ -233,10 +233,10 @@
       "v8"
     ],
     "installer": {
-      "url": "https://nodejs.org/dist/v26.13.0/node-v26.13.0-x64.msi",
+      "url": "https://nodejs.org/dist/v26.13.1/node-v26.13.1-x64.msi",
       "type": "msi",
       "architecture": "x64",
-      "sha256": "0E5EE99C7CBF922887F04AF268E3665990748945336A44956F47CC0DF695B6DF",
+      "sha256": "0398CED8446E119478C724D1AA37C5AFD6AA1A76FCEAB12787EB9714C5ED8B45",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -247,7 +247,7 @@
   {
     "id": "Notepad++.Notepad++",
     "name": "Notepad++",
-    "version": "8.9.9",
+    "version": "8.9.9.1",
     "publisher": "Notepad++ Team",
     "description": "Notepad++ is a free source code editor that supports several languages.",
     "license": "GPL-3.0-or-later",
@@ -263,10 +263,10 @@
       "text-editor"
     ],
     "installer": {
-      "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9/npp.8.9.9.Installer.x64.msi",
+      "url": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.Installer.x64.msi",
       "type": "wix",
       "architecture": "x64",
-      "sha256": "52260E91DD98ADDA3413DE1555E042DEBEBC89615FAB7A9BB0C20E4292491D3C",
+      "sha256": "E3B0607A092CE2604FBDAC027DB2C94915995E8E568EBD226F8C5493C2F61A80",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -276,30 +276,27 @@
   },
   {
     "id": "Python.Python",
-    "name": "Python 3.14",
-    "version": "3.14.10",
+    "name": "Python 3.15",
+    "version": "3.15.2",
     "publisher": "Python Software Foundation",
     "description": "A programming language that lets you work more quickly and integrate your systems more effectively.",
     "license": "PSF-2.0",
     "homepage": "https://www.python.org/",
     "category": "Development",
     "tags": [
-      "9pnrbtzxmb4z",
-      "idna",
       "language",
       "pip3",
       "programming",
       "programming-language",
       "python",
       "python3",
-      "requirescmd",
       "script"
     ],
     "installer": {
-      "url": "https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe",
+      "url": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe",
       "type": "burn",
       "architecture": "x64",
-      "sha256": "92480239264744FE0386A1BD8275786FEFA126E3129E56A68E22B52C73329965",
+      "sha256": "06E225A228191B0F4D1DCF6905FBB21BF9F6970D13A2EC63137AB9BEE76F15AA",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -331,7 +328,7 @@
   {
     "id": "astral-sh.uv",
     "name": "uv",
-    "version": "0.13.7",
+    "version": "0.13.8",
     "publisher": "Astral Software Inc.",
     "description": "An extremely fast Python package and project manager, written in Rust.",
     "license": "Apache-2.0 or MIT",
@@ -341,10 +338,10 @@
       "python"
     ],
     "installer": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.7/uv-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.8/uv-x86_64-pc-windows-msvc.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "0CDC5B38FE5A8168ED6A25814F5BA43C21D313DD3187314FCCB37B7CEC46E021",
+      "sha256": "529E78A9CEC6CD7E3E014F7ECD8BDA0C113969D4ED0F2EFEEDB85C30943325B8",
       "silentArgs": ""
     },
     "icon": {

@@ -322,7 +322,7 @@
   {
     "id": "Microsoft.PowerShell",
     "name": "PowerShell",
-    "version": "7.6.9.0",
+    "version": "7.7.0.0",
     "publisher": "Microsoft Corporation",
     "description": "PowerShell is a cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework. PowerShell runs on Windows, Linux, and macOS.",
     "license": "MIT",
@@ -337,11 +337,11 @@
       "shell"
     ],
     "installer": {
-      "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.9/PowerShell-7.6.9-win-x64.msi",
-      "type": "wix",
+      "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/PowerShell-7.7.0.msixbundle",
+      "type": "msixbundle",
       "architecture": "x64",
-      "sha256": "50D33C7494AAF82B987CFD4DE3F232D04F91FDD4C0DEECA8A669CCED3E7CF8F9",
-      "silentArgs": "/quiet /norestart"
+      "sha256": "E00C349858C2D273F29485541ECE91617B435ACCDD5E3F156D68D5CB97740022",
+      "silentArgs": ""
     },
     "icon": {
       "file": "icons/microsoft-powershell.png",
@@ -504,7 +504,7 @@
   {
     "id": "WinSCP.WinSCP",
     "name": "WinSCP",
-    "version": "6.7",
+    "version": "6.7.1",
     "publisher": "Martin Prikryl",
     "description": "Free SFTP, SCP, S3 and FTP client for Windows",
     "license": "GPL-3.0-or-later",
@@ -521,10 +521,10 @@
       "webdav"
     ],
     "installer": {
-      "url": "https://sourceforge.net/projects/winscp/files/WinSCP/6.7/WinSCP-6.7.msi/download",
+      "url": "https://sourceforge.net/projects/winscp/files/WinSCP/6.7.1/WinSCP-6.7.1.msi/download",
       "type": "wix",
       "architecture": "x86",
-      "sha256": "BF69FB2EF3345BA7639F7EE4DCCEAC53198DB9E5644926B39B2853931299E53E",
+      "sha256": "6F13955925447F0714BC8E6DE9E9BE7E59E5352422284C27F4FF0AD9C68CDA6C",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
