@@ -132,7 +132,7 @@
   {
     "id": "CrystalDewWorld.CrystalDiskInfo",
     "name": "CrystalDiskInfo",
-    "version": "9.9.4",
+    "version": "9.9.5",
     "publisher": "Crystal Dew World",
     "description": "A HDD/SSD utility software which supports parts of USB, Intel RAID and NVMe.",
     "license": "MIT",
@@ -157,10 +157,10 @@
       "xp8k4rgx25g3gm"
     ],
     "installer": {
-      "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.4/CrystalDiskInfo9_9_4.exe/download",
+      "url": "https://sourceforge.net/projects/crystaldiskinfo/files/9.9.5/CrystalDiskInfo9_9_5.exe/download",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "248D99FC43041E6C9C486BEAAE3E38E7FB864D8787B31F24D7634E0032952333",
+      "sha256": "17CF38131D89003C666D499CCB62B5B9418B0127D7F362AEEFEAA048481A8912",
       "silentArgs": "/S"
     },
     "icon": {
@@ -202,7 +202,7 @@
   {
     "id": "cURL.cURL",
     "name": "cURL",
-    "version": "8.23.0.8",
+    "version": "8.23.0.9",
     "publisher": "curl",
     "description": "Command line tool and library for transferring data with URLs",
     "license": "Freeware",
@@ -210,10 +210,10 @@
     "category": "Utilities",
     "tags": [],
     "installer": {
-      "url": "https://curl.se/windows/dl-8.23.0_8/curl-8.23.0_8-win64-mingw.zip",
+      "url": "https://curl.se/windows/dl-8.23.0_9/curl-8.23.0_9-win64-mingw.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "CA5B0FD6E7A6DBDE210281F545C73A89784F2E88104A2CDFE0B73EA3DFED5B3A",
+      "sha256": "89CB71930F4242D884E8E349463455932AB1D089B20F4F99318261A3CBFF9167",
       "silentArgs": ""
     },
     "icon": {
@@ -259,7 +259,7 @@
   {
     "id": "Gyan.FFmpeg",
     "name": "FFmpeg",
-    "version": "9.0.2",
+    "version": "9.1",
     "publisher": "Gyan",
     "description": "A complete, cross-platform solution to record, convert and stream audio and video.",
     "license": "GPL-3.0",
@@ -284,10 +284,10 @@
       "video"
     ],
     "installer": {
-      "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.0.2/ffmpeg-9.0.2-full_build.zip",
+      "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-full_build.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "759D0A9831C436A0EB331AD36F236C06CB04AAA0005DA46571F0E9D3D9206F6B",
+      "sha256": "F9A83BE8F97B8989A223A15E4AF234ACCD0842BACF7C126AF5A3AAE759785E48",
       "silentArgs": ""
     },
     "icon": {
@@ -379,28 +379,28 @@
   {
     "id": "Rufus.Rufus",
     "name": "Rufus",
-    "version": "4.15",
+    "version": "4.16",
     "publisher": "pbatard",
     "description": "A utility that helps format and create bootable USB flash drives, such as USB keys/pendrives, memory sticks, etc.",
     "license": "GPL-3.0-or-later",
     "homepage": "https://rufus.ie/",
     "category": "Utilities",
     "tags": [
-      "operating-system-booting",
-      "os-booting",
+      "bootable-drives",
       "formatting",
       "foss",
+      "operating-system-booting",
+      "os-booting",
       "uefi",
       "unetbootin",
       "utility",
-      "bootable-drives",
       "windows-to-go"
     ],
     "installer": {
-      "url": "https://github.com/pbatard/rufus/releases/download/v4.15/rufus-4.15.exe",
+      "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "84C8A437F8AF89257524478489E5C85F1EDF25F761D299E2BCDE46AC0AFBE106",
+      "sha256": "8351A56C134AA6DD26A930D702CC3FD57F11EF90B17E55A8DE960D5A73D46CFC",
       "silentArgs": "/S"
     },
     "icon": {

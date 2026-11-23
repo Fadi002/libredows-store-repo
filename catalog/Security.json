@@ -2,7 +2,7 @@
   {
     "id": "Bitwarden.Bitwarden",
     "name": "Bitwarden",
-    "version": "2026.10.4",
+    "version": "2026.11.0",
     "publisher": "Bitwarden Inc.",
     "description": "A secure and free password manager for all of your devices.",
     "license": "GPL-3.0 or Bitwarden-1.0",
@@ -20,10 +20,10 @@
       "vault"
     ],
     "installer": {
-      "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.10.4/Bitwarden-Installer-2026.10.4.exe",
+      "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-Installer-2026.11.0.exe",
       "type": "nullsoft",
       "architecture": "x64",
-      "sha256": "AAEDFEAF73511B9095A5009454BB037A053C9A60E7C5ED23717B7B6047193A13",
+      "sha256": "C8E7EE33B43B9FD6BAADA11B4355A684BB8944EA58173423FA108D244BCBDF0A",
       "silentArgs": "/S"
     },
     "icon": {
@@ -34,7 +34,7 @@
   {
     "id": "Cryptomator.Cryptomator",
     "name": "Cryptomator",
-    "version": "1.19.6",
+    "version": "1.19.7",
     "publisher": "Skymatic GmbH",
     "description": "Encryption made easy and optimized for the cloud",
     "license": "GPL-3.0",
@@ -49,10 +49,10 @@
       "security"
     ],
     "installer": {
-      "url": "https://github.com/cryptomator/cryptomator/releases/download/1.19.6/Cryptomator-1.19.6-x64.msi",
+      "url": "https://github.com/cryptomator/cryptomator/releases/download/1.19.7/Cryptomator-1.19.7-x64.msi",
       "type": "msi",
       "architecture": "x64",
-      "sha256": "AD416A6DFF6AD969C2C346A9050B650E49FE5DA9AC30C948148AE6B8412EBBCE",
+      "sha256": "E8079987C521549ED32CA37DB2480417F31824EF847771428590F01C9E2442F5",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -155,7 +155,7 @@
   {
     "id": "Proton.ProtonVPN",
     "name": "Proton VPN",
-    "version": "5.1.9",
+    "version": "5.1.10",
     "publisher": "Proton AG",
     "description": "High-speed Swiss VPN that safeguards your privacy.",
     "license": "GPL-3.0",
@@ -171,10 +171,10 @@
       "vpn"
     ],
     "installer": {
-      "url": "https://vpn.protondownload.com/download/ProtonVPN_v5.1.9_x64.exe",
+      "url": "https://vpn.protondownload.com/download/ProtonVPN_v5.1.10_x64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "8454EBA06A37C0A636EC8DCFE6A7A823A68A78EE8FE2EEDA2D651CD5CD6C3D70",
+      "sha256": "67EE2E03322ABC313430C0AEB2702DB5AB09B070CD7E97C4636B44523589CF56",
       "silentArgs": "/S"
     },
     "icon": {

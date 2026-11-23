@@ -41,7 +41,7 @@
   {
     "id": "AppFlowy.AppFlowy",
     "name": "AppFlowy",
-    "version": "0.15.0",
+    "version": "0.15.1",
     "publisher": "AppFlowy-IO",
     "description": "The Open Source Alternative To Notion.",
     "license": "AGPL-3.0",
@@ -66,10 +66,10 @@
       "wiki"
     ],
     "installer": {
-      "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.0/AppFlowy-0.15.0-windows-x86_64.exe",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-windows-x86_64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "FAD56CCDB0532AE49F9841410D67ED18F5D88091A8743663EA9E073517D24676",
+      "sha256": "7CA3952D876B2226B506156131EF390C5130C9372E974011649D90AC15094721",
       "silentArgs": "/sp- /verysilent /norestart"
     },
     "icon": {
@@ -80,7 +80,7 @@
   {
     "id": "Joplin.Joplin",
     "name": "Joplin",
-    "version": "3.7.22",
+    "version": "3.7.24",
     "publisher": "Laurent Cozic",
     "description": "Joplin is an open source note-taking app. Capture your thoughts and securely access them from any device.",
     "license": "AGPL-3.0-or-later",
@@ -98,10 +98,10 @@
       "todo"
     ],
     "installer": {
-      "url": "https://github.com/laurent22/joplin/releases/download/v3.7.22/Joplin-Setup-3.7.22.exe",
+      "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe",
       "type": "exe",
       "architecture": "x86",
-      "sha256": "EE11551239E7D680F76C6A4DDBC2362DDA850981904FDB365298E4D43BF1DF4D",
+      "sha256": "9B528527BF24C4657C35052309437D2798C2AB38F80E32B66F0DEDB8DAEB3EC9",
       "silentArgs": "/S"
     },
     "icon": {

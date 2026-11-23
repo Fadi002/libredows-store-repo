@@ -2,7 +2,7 @@
   {
     "id": "DBeaver.DBeaver.Community",
     "name": "DBeaver",
-    "version": "26.2.4",
+    "version": "26.2.5",
     "publisher": "DBeaver Corp",
     "description": "Free Universal Database Tool",
     "license": "Apache-2.0",
@@ -27,10 +27,10 @@
       "tool"
     ],
     "installer": {
-      "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.4/dbeaver-ce-26.2.4-windows-x86_64.exe",
+      "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5/dbeaver-ce-26.2.5-windows-x86_64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "9F50CA4C9F84ABFDC6A27636206183B252A296D31157009418FFD15DB50353F9",
+      "sha256": "8CCE0A921EF3E0F43DD13357304BD0C18EFF1CFCBF52F848DB8F854AF469CCE3",
       "silentArgs": "/S"
     },
     "icon": {
@@ -41,7 +41,7 @@
   {
     "id": "Git.Git",
     "name": "Git",
-    "version": "2.56.0.4",
+    "version": "2.56.1",
     "publisher": "The Git Development Community",
     "description": "A free and open source distributed version control system",
     "license": "GPL-2.0",
@@ -52,10 +52,10 @@
       "vcs"
     ],
     "installer": {
-      "url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.4/Git-2.56.0.4-64-bit.exe",
+      "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "4961A4A8CC778D8B6E00A5819E5FE4D078B754555AFF7AEDC2D77A5D74C2DE80",
+      "sha256": "C330C72E10B408CC39994BFEFDB63542B0D93D21699325C3E0BD874AF8A5A559",
       "silentArgs": "/SP- /VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
     },
     "icon": {
@@ -66,7 +66,7 @@
   {
     "id": "GitHub.GitHubDesktop",
     "name": "GitHub Desktop",
-    "version": "3.6.11",
+    "version": "3.7.0",
     "publisher": "GitHub, Inc.",
     "description": "Focus on what matters instead of fighting with Git.",
     "license": "MIT",
@@ -77,10 +77,10 @@
       "github"
     ],
     "installer": {
-      "url": "https://desktop.githubusercontent.com/releases/3.6.11-0102f49a/GitHubDesktopSetup-x64.msi",
+      "url": "https://desktop.githubusercontent.com/releases/3.7.0-f13859b6/GitHubDesktopSetup-x64.msi",
       "type": "wix",
       "architecture": "x64",
-      "sha256": "30E8F88B559FD0CEA5A4C3B5F50E0E6D56137405067A70F8FF1CE163D8403487",
+      "sha256": "A8FA288473C618FBA1049E89D220A6A12B444B4BD388D86B35A6DA261EF4577C",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -119,7 +119,7 @@
   {
     "id": "GnuPG.Gpg4win",
     "name": "Gpg4win",
-    "version": "5.1.1",
+    "version": "5.1.2",
     "publisher": "The Gpg4win Project",
     "description": "A secure solution for file and email encryption.",
     "license": "GPL-2.0",
@@ -138,10 +138,10 @@
       "signature"
     ],
     "installer": {
-      "url": "https://files.gpg4win.org/gpg4win-5.1.1.exe",
+      "url": "https://files.gpg4win.org/gpg4win-5.1.2.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "ED19C0C89EC42FE32C52A7ABD6E3DA5F491752700546B9EED7DDF82FD303CDDF",
+      "sha256": "6BD36865F951C299E559ECB891F22E19B6FA0F4DFEDC596F73D259F8365408EB",
       "silentArgs": "/S"
     }
   },
@@ -328,7 +328,7 @@
   {
     "id": "astral-sh.uv",
     "name": "uv",
-    "version": "0.13.8",
+    "version": "0.13.9",
     "publisher": "Astral Software Inc.",
     "description": "An extremely fast Python package and project manager, written in Rust.",
     "license": "Apache-2.0 or MIT",
@@ -338,10 +338,10 @@
       "python"
     ],
     "installer": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.8/uv-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-x86_64-pc-windows-msvc.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "529E78A9CEC6CD7E3E014F7ECD8BDA0C113969D4ED0F2EFEEDB85C30943325B8",
+      "sha256": "EDD61F7F5728A56CC62455386661860BDFC7BAB65872F39B0C25BDCC1D8E1BEB",
       "silentArgs": ""
     },
     "icon": {
@@ -383,7 +383,7 @@
   {
     "id": "WiresharkFoundation.Wireshark",
     "name": "Wireshark",
-    "version": "4.6.9",
+    "version": "4.6.10",
     "publisher": "The Wireshark developer community, https://www.wireshark.org",
     "description": "The world's most popular network protocol analyzer.",
     "license": "GPL-2.0",
@@ -399,10 +399,10 @@
       "traffic"
     ],
     "installer": {
-      "url": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.9-x64.msi",
+      "url": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.msi",
       "type": "wix",
       "architecture": "x64",
-      "sha256": "1975DFC96581A9B674FDA3F41AC1585963B4BA52EA9459F3B6D9CEDFAC3A7217",
+      "sha256": "DBCFC374215C48F12F16BF059943BE59D1F17C68A22E58F7AB6D84C131B42006",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {

@@ -209,10 +209,10 @@
     "id": "OpenSCAD.OpenSCAD",
     "name": "OpenSCAD",
     "version": "2021.01",
-    "publisher": "OpenSCAD",
+    "publisher": "The OpenSCAD Developers",
     "description": "OpenSCAD is software for creating solid 3D CAD objects.",
-    "license": "GNU GPLv2",
-    "homepage": "https://www.openscad.org/",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://openscad.org/",
     "category": "Design",
     "tags": [
       "3d",
@@ -230,7 +230,7 @@
     },
     "icon": {
       "file": "icons/openscad-openscad.ico",
-      "url": "https://icons.duckduckgo.com/ip3/www.openscad.org.ico"
+      "url": "https://icons.duckduckgo.com/ip3/openscad.org.ico"
     }
   },
   {
