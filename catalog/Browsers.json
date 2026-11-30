@@ -31,7 +31,7 @@
   {
     "id": "LibreWolf.LibreWolf",
     "name": "LibreWolf",
-    "version": "160.0.1-1",
+    "version": "161.0-1",
     "publisher": "LibreWolf",
     "description": "A custom version of Firefox, focused on privacy, security and freedom.",
     "license": "MPL-2.0",
@@ -49,10 +49,10 @@
       "webpage"
     ],
     "installer": {
-      "url": "https://dl.librewolf.net/librewolf/160.0.1-1/librewolf-160.0.1-1-windows-x86_64-setup.exe",
+      "url": "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-windows-x86_64-setup.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "FC7AA0C905C67697AEB16EE3D57037B6D93B01F4F73DDDC45DD4D24D04801E24",
+      "sha256": "7507BFFC68CBCC05FB66F46C8D6F9913193EE6BC7B871333CCE6432742400DF1",
       "silentArgs": "/S"
     },
     "icon": {
@@ -94,7 +94,7 @@
   {
     "id": "UngoogledChromium.UngoogledChromium",
     "name": "Ungoogled Chromium",
-    "version": "158.0.8127.36-1.1",
+    "version": "158.0.8127.88-1.1",
     "publisher": "ungoogled-software",
     "description": "Windows packaging for ungoogled-chromium",
     "license": "BSD-3-Clause",
@@ -102,7 +102,7 @@
     "category": "Browsers",
     "tags": [],
     "installer": {
-      "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.36-1.1/ungoogled-chromium_158.0.8127.36-1.1_installer_x64.exe",
+      "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.88-1.1/ungoogled-chromium_158.0.8127.88-1.1_installer_x64.exe",
       "type": "exe",
       "architecture": "x64",
       "sha256": "",
@@ -116,7 +116,7 @@
   {
     "id": "Waterfox.Waterfox",
     "name": "Waterfox",
-    "version": "6.7.8",
+    "version": "6.7.9",
     "publisher": "BrowserWorks",
     "description": "Fast and Private Web Browser",
     "license": "MPL-2.0",
@@ -135,10 +135,10 @@
       "web-browser"
     ],
     "installer": {
-      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.8/WINNT_x86_64/Waterfox%20Setup%206.7.8.exe",
+      "url": "https://cdn.waterfox.com/waterfox/releases/6.7.9/WINNT_x86_64/Waterfox%20Setup%206.7.9.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "956C532F4811DC261DD48D68FB98F54E8A22EC989C0F6F2DD7798BFA1149869C",
+      "sha256": "AF22007154E320157DD360D3D6C6907826D7147495CC29251A216F54A9D00788",
       "silentArgs": "-ms"
     },
     "icon": {

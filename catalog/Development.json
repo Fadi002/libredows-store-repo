@@ -66,7 +66,7 @@
   {
     "id": "GitHub.GitHubDesktop",
     "name": "GitHub Desktop",
-    "version": "3.7.0",
+    "version": "3.7.1",
     "publisher": "GitHub, Inc.",
     "description": "Focus on what matters instead of fighting with Git.",
     "license": "MIT",
@@ -77,10 +77,10 @@
       "github"
     ],
     "installer": {
-      "url": "https://desktop.githubusercontent.com/releases/3.7.0-f13859b6/GitHubDesktopSetup-x64.msi",
+      "url": "https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktopSetup-x64.msi",
       "type": "wix",
       "architecture": "x64",
-      "sha256": "A8FA288473C618FBA1049E89D220A6A12B444B4BD388D86B35A6DA261EF4577C",
+      "sha256": "75AA838AB0956A5C28E4F34A3BFEE26D5E7EED115000146513766C2D1A2F06A1",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -328,7 +328,7 @@
   {
     "id": "astral-sh.uv",
     "name": "uv",
-    "version": "0.13.9",
+    "version": "0.13.10",
     "publisher": "Astral Software Inc.",
     "description": "An extremely fast Python package and project manager, written in Rust.",
     "license": "Apache-2.0 or MIT",
@@ -338,10 +338,10 @@
       "python"
     ],
     "installer": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-pc-windows-msvc.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "EDD61F7F5728A56CC62455386661860BDFC7BAB65872F39B0C25BDCC1D8E1BEB",
+      "sha256": "297B3881FE1ADFB922BECC2C1613202ABB41DC83EA5FF43D472AA087CA1F8683",
       "silentArgs": ""
     },
     "icon": {
@@ -413,7 +413,7 @@
   {
     "id": "yt-dlp.yt-dlp",
     "name": "yt-dlp",
-    "version": "2026.10.26",
+    "version": "2026.11.23",
     "publisher": "yt-dlp",
     "description": "A feature-rich command-line audio/video downloader.",
     "license": "Unlicense",
@@ -435,10 +435,10 @@
       "ytdlp"
     ],
     "installer": {
-      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp.exe",
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "F5389D3698ECDE4EF06F4E6B1CE0294FE9AC1396228C8990B8D3416D6D177A7D",
+      "sha256": "622ED48023CAC1DAA52A3BF3A6AC38F03514DE214B5F0FA069389FD0F6D17E5C",
       "silentArgs": "/S"
     },
     "icon": {

@@ -2,7 +2,7 @@
   {
     "id": "Element.Element",
     "name": "Element",
-    "version": "1.12.35",
+    "version": "1.12.36",
     "publisher": "Element",
     "description": "Secure collaboration and messaging",
     "license": "AGPL-3.0-only or GPL-3.0-only",
@@ -26,10 +26,10 @@
       "talk"
     ],
     "installer": {
-      "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.35.exe",
+      "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.36.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "8064DB8E9B2A5EFF871B56EF063AF4FC751F1058344F108285C33A9BB97BA994",
+      "sha256": "1EC8CFA2C027B1AB64F0D8408FAE995E9028BD123D0CC8806C9817DBC0084918",
       "silentArgs": "--silent"
     },
     "icon": {
@@ -100,7 +100,7 @@
   {
     "id": "Mozilla.Thunderbird",
     "name": "Mozilla Thunderbird (en-US)",
-    "version": "160.0",
+    "version": "161.0",
     "publisher": "Mozilla",
     "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
     "license": "MPL-2.0",
@@ -111,10 +111,10 @@
       "mail"
     ],
     "installer": {
-      "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/160.0/win64/en-US/Thunderbird%20Setup%20160.0.exe",
+      "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/161.0/win64/en-US/Thunderbird%20Setup%20161.0.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "27C75ECB78609505B1C89E139FA172B634C74EB1B5E823C49AEFEE15286111A0",
+      "sha256": "8575EC2D844F68065CE2B0E7F86D0F8C4027610DDD5193B6A7AF796D4BB40306",
       "silentArgs": "/S /PreventRebootRequired=true"
     },
     "icon": {

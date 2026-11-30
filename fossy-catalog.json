@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "generated": "2026-11-23T11:24:03Z",
+  "generated": "2026-11-30T12:28:41Z",
   "total": 84,
   "apps": [
     {
@@ -35,7 +35,7 @@
     {
       "id": "LibreWolf.LibreWolf",
       "name": "LibreWolf",
-      "version": "160.0.1-1",
+      "version": "161.0-1",
       "publisher": "LibreWolf",
       "description": "A custom version of Firefox, focused on privacy, security and freedom.",
       "license": "MPL-2.0",
@@ -53,10 +53,10 @@
         "webpage"
       ],
       "installer": {
-        "url": "https://dl.librewolf.net/librewolf/160.0.1-1/librewolf-160.0.1-1-windows-x86_64-setup.exe",
+        "url": "https://dl.librewolf.net/librewolf/161.0-1/librewolf-161.0-1-windows-x86_64-setup.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "FC7AA0C905C67697AEB16EE3D57037B6D93B01F4F73DDDC45DD4D24D04801E24",
+        "sha256": "7507BFFC68CBCC05FB66F46C8D6F9913193EE6BC7B871333CCE6432742400DF1",
         "silentArgs": "/S"
       },
       "icon": {
@@ -98,7 +98,7 @@
     {
       "id": "UngoogledChromium.UngoogledChromium",
       "name": "Ungoogled Chromium",
-      "version": "158.0.8127.36-1.1",
+      "version": "158.0.8127.88-1.1",
       "publisher": "ungoogled-software",
       "description": "Windows packaging for ungoogled-chromium",
       "license": "BSD-3-Clause",
@@ -106,7 +106,7 @@
       "category": "Browsers",
       "tags": [],
       "installer": {
-        "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.36-1.1/ungoogled-chromium_158.0.8127.36-1.1_installer_x64.exe",
+        "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.88-1.1/ungoogled-chromium_158.0.8127.88-1.1_installer_x64.exe",
         "type": "exe",
         "architecture": "x64",
         "sha256": "",
@@ -120,7 +120,7 @@
     {
       "id": "Waterfox.Waterfox",
       "name": "Waterfox",
-      "version": "6.7.8",
+      "version": "6.7.9",
       "publisher": "BrowserWorks",
       "description": "Fast and Private Web Browser",
       "license": "MPL-2.0",
@@ -139,10 +139,10 @@
         "web-browser"
       ],
       "installer": {
-        "url": "https://cdn.waterfox.com/waterfox/releases/6.7.8/WINNT_x86_64/Waterfox%20Setup%206.7.8.exe",
+        "url": "https://cdn.waterfox.com/waterfox/releases/6.7.9/WINNT_x86_64/Waterfox%20Setup%206.7.9.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "956C532F4811DC261DD48D68FB98F54E8A22EC989C0F6F2DD7798BFA1149869C",
+        "sha256": "AF22007154E320157DD360D3D6C6907826D7147495CC29251A216F54A9D00788",
         "silentArgs": "-ms"
       },
       "icon": {
@@ -153,7 +153,7 @@
     {
       "id": "Element.Element",
       "name": "Element",
-      "version": "1.12.35",
+      "version": "1.12.36",
       "publisher": "Element",
       "description": "Secure collaboration and messaging",
       "license": "AGPL-3.0-only or GPL-3.0-only",
@@ -177,10 +177,10 @@
         "talk"
       ],
       "installer": {
-        "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.35.exe",
+        "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.36.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "8064DB8E9B2A5EFF871B56EF063AF4FC751F1058344F108285C33A9BB97BA994",
+        "sha256": "1EC8CFA2C027B1AB64F0D8408FAE995E9028BD123D0CC8806C9817DBC0084918",
         "silentArgs": "--silent"
       },
       "icon": {
@@ -251,7 +251,7 @@
     {
       "id": "Mozilla.Thunderbird",
       "name": "Mozilla Thunderbird (en-US)",
-      "version": "160.0",
+      "version": "161.0",
       "publisher": "Mozilla",
       "description": "Thunderbird is a free email application that is easy to set up and customize - and it's loaded with great features!",
       "license": "MPL-2.0",
@@ -262,10 +262,10 @@
         "mail"
       ],
       "installer": {
-        "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/160.0/win64/en-US/Thunderbird%20Setup%20160.0.exe",
+        "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/161.0/win64/en-US/Thunderbird%20Setup%20161.0.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "27C75ECB78609505B1C89E139FA172B634C74EB1B5E823C49AEFEE15286111A0",
+        "sha256": "8575EC2D844F68065CE2B0E7F86D0F8C4027610DDD5193B6A7AF796D4BB40306",
         "silentArgs": "/S /PreventRebootRequired=true"
       },
       "icon": {
@@ -458,7 +458,7 @@
     {
       "id": "KDE.Krita",
       "name": "Krita",
-      "version": "5.3.4.1",
+      "version": "5.3.5.0",
       "publisher": "Krita Foundation",
       "description": "Krita is a professional FREE and open source painting program. It is made by artists that want to see affordable art tools for everyone.",
       "license": "GPL-3.0",
@@ -473,10 +473,10 @@
         "sketching"
       ],
       "installer": {
-        "url": "https://download.kde.org/stable/krita/5.3.4.1/krita-x64-5.3.4.1-setup.exe",
+        "url": "https://download.kde.org/stable/krita/5.3.5/krita-x64-5.3.5-setup.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "025523CF1751FF209FAF7ECFE1CFF851F2CDAB64ACB8C555B307B349AD56CE8F",
+        "sha256": "C21930C3D409519A873D3DE9793068DF954C21A4209C3AC42EF7732F82BEAF27",
         "silentArgs": "/S"
       },
       "icon": {
@@ -635,7 +635,7 @@
     {
       "id": "GitHub.GitHubDesktop",
       "name": "GitHub Desktop",
-      "version": "3.7.0",
+      "version": "3.7.1",
       "publisher": "GitHub, Inc.",
       "description": "Focus on what matters instead of fighting with Git.",
       "license": "MIT",
@@ -646,10 +646,10 @@
         "github"
       ],
       "installer": {
-        "url": "https://desktop.githubusercontent.com/releases/3.7.0-f13859b6/GitHubDesktopSetup-x64.msi",
+        "url": "https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktopSetup-x64.msi",
         "type": "wix",
         "architecture": "x64",
-        "sha256": "A8FA288473C618FBA1049E89D220A6A12B444B4BD388D86B35A6DA261EF4577C",
+        "sha256": "75AA838AB0956A5C28E4F34A3BFEE26D5E7EED115000146513766C2D1A2F06A1",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -897,7 +897,7 @@
     {
       "id": "astral-sh.uv",
       "name": "uv",
-      "version": "0.13.9",
+      "version": "0.13.10",
       "publisher": "Astral Software Inc.",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "license": "Apache-2.0 or MIT",
@@ -907,10 +907,10 @@
         "python"
       ],
       "installer": {
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.9/uv-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-pc-windows-msvc.zip",
         "type": "zip",
         "architecture": "x64",
-        "sha256": "EDD61F7F5728A56CC62455386661860BDFC7BAB65872F39B0C25BDCC1D8E1BEB",
+        "sha256": "297B3881FE1ADFB922BECC2C1613202ABB41DC83EA5FF43D472AA087CA1F8683",
         "silentArgs": ""
       },
       "icon": {
@@ -982,7 +982,7 @@
     {
       "id": "yt-dlp.yt-dlp",
       "name": "yt-dlp",
-      "version": "2026.10.26",
+      "version": "2026.11.23",
       "publisher": "yt-dlp",
       "description": "A feature-rich command-line audio/video downloader.",
       "license": "Unlicense",
@@ -1004,10 +1004,10 @@
         "ytdlp"
       ],
       "installer": {
-        "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp.exe",
+        "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "F5389D3698ECDE4EF06F4E6B1CE0294FE9AC1396228C8990B8D3416D6D177A7D",
+        "sha256": "622ED48023CAC1DAA52A3BF3A6AC38F03514DE214B5F0FA069389FD0F6D17E5C",
         "silentArgs": "/S"
       },
       "icon": {
@@ -1018,7 +1018,7 @@
     {
       "id": "LocalSend.LocalSend",
       "name": "LocalSend",
-      "version": "1.18.2",
+      "version": "1.19.0",
       "publisher": "Tien Do Nam",
       "description": "Share files to nearby devices. Free, open source, cross-platform. An open source cross-platform alternative to AirDrop.",
       "license": "Apache-2.0",
@@ -1035,10 +1035,10 @@
         "wifi"
       ],
       "installer": {
-        "url": "https://github.com/localsend/localsend/releases/download/v1.18.2/LocalSend-1.18.2-windows-x86-64.exe",
+        "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-windows-x86-64.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "122783E6ABB4B0A1F1603D896F46A03AEDA3004479EBD3175CAB4DDAC6B60919",
+        "sha256": "0DF76352124634C8D998867B813CB5AE96613F4A3B6E52D8D3E497DBA63C01E0",
         "silentArgs": "/S"
       },
       "icon": {
@@ -1077,7 +1077,7 @@
     {
       "id": "qBittorrent.qBittorrent",
       "name": "qBittorrent",
-      "version": "5.3.0",
+      "version": "5.3.1",
       "publisher": "The qBittorrent project",
       "description": "Free and reliable P2P Bittorent client.",
       "license": "GPL-3.0",
@@ -1095,10 +1095,10 @@
         "upload"
       ],
       "installer": {
-        "url": "https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.0/qbittorrent_5.3.0_x64_setup.exe/download",
+        "url": "https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe/download",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "AFF5B3BDC00D6E5773D6099BA30F9696DD3DFD1669AB0F64CE5C4E7168486436",
+        "sha256": "836D0F415FDF195CB861A3BC88AC603D2BF4480F78A334D512AD0E458E7C8DB5",
         "silentArgs": "/S"
       },
       "icon": {
@@ -1141,7 +1141,7 @@
     {
       "id": "ShareX.ShareX",
       "name": "ShareX",
-      "version": "22.4.0",
+      "version": "22.5.0",
       "publisher": "ShareX Team",
       "description": "Screen capture, file sharing and productivity tool",
       "license": "GPL-3.0",
@@ -1164,10 +1164,10 @@
         "upload"
       ],
       "installer": {
-        "url": "https://github.com/ShareX/ShareX/releases/download/v22.4.0/ShareX-22.4.0-setup-x64.exe",
+        "url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "5FAC6EE58600976586D706F164B0F8A992FFF7679BF2724A1F678C4A63894A8E",
+        "sha256": "0AC699FDE6D29C53EC135864509A7B802FA2E9004484F34165095E5A744D4C0F",
         "silentArgs": "/S"
       },
       "icon": {
@@ -1423,7 +1423,7 @@
     {
       "id": "OBSProject.OBSStudio",
       "name": "OBS Studio",
-      "version": "33.0.1",
+      "version": "33.0.3",
       "publisher": "OBS Project",
       "description": "Free and open source software for video recording and live streaming.",
       "license": "GPL-2.0",
@@ -1440,10 +1440,10 @@
         "video-recording"
       ],
       "installer": {
-        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.1/OBS-Studio-33.0.1-Windows-x64-Installer.exe",
-        "type": "nullsoft",
+        "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+        "type": "exe",
         "architecture": "x64",
-        "sha256": "37ECDE4D9A28E8AEEB07623C8469B5D558EB264E02CCF435BB859891C401758B",
+        "sha256": "700BE33C01468C2A1E43820BBCC49BA914F570F0F82250022BB680FBA43B2A67",
         "silentArgs": "/S"
       },
       "icon": {
@@ -1954,7 +1954,7 @@
     {
       "id": "TorProject.TorBrowser",
       "name": "Tor Browser",
-      "version": "16.0.1",
+      "version": "16.0.3",
       "publisher": "Tor Project",
       "description": "Protect yourself against tracking, surveillance, and censorship.",
       "license": "MPL-2.0",
@@ -1975,10 +1975,10 @@
         "web-browser"
       ],
       "installer": {
-        "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-browser-windows-x86_64-portable-16.0.1.exe",
+        "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-browser-windows-x86_64-portable-16.0.3.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "FBEF840BA111409213DEC2291E3594A43B82525545CDEF0490A5750F24F5F232",
+        "sha256": "824EECB64BEA43D9F312F375D8601563958493909FFD6C3F2372BCC13DA5284A",
         "silentArgs": "/S"
       },
       "icon": {
@@ -2211,7 +2211,7 @@
     {
       "id": "cURL.cURL",
       "name": "cURL",
-      "version": "8.23.0.9",
+      "version": "8.23.0.10",
       "publisher": "curl",
       "description": "Command line tool and library for transferring data with URLs",
       "license": "Freeware",
@@ -2219,10 +2219,10 @@
       "category": "Utilities",
       "tags": [],
       "installer": {
-        "url": "https://curl.se/windows/dl-8.23.0_9/curl-8.23.0_9-win64-mingw.zip",
+        "url": "https://curl.se/windows/dl-8.23.0_10/curl-8.23.0_10-win64-mingw.zip",
         "type": "zip",
         "architecture": "x64",
-        "sha256": "89CB71930F4242D884E8E349463455932AB1D089B20F4F99318261A3CBFF9167",
+        "sha256": "7157104332C15C80EDBA0359446584CB317C63F4C3CF5E569B76ECAD5AA0E197",
         "silentArgs": ""
       },
       "icon": {

@@ -10,7 +10,7 @@
   {
     "id": "LibreWolf.LibreWolf",
     "name": "LibreWolf",
-    "version": "160.0.1-1",
+    "version": "161.0-1",
     "category": "Browsers",
     "homepage": "https://librewolf.net/",
     "icon": "icons/librewolf-librewolf.ico"
@@ -26,7 +26,7 @@
   {
     "id": "UngoogledChromium.UngoogledChromium",
     "name": "Ungoogled Chromium",
-    "version": "158.0.8127.36-1.1",
+    "version": "158.0.8127.88-1.1",
     "category": "Browsers",
     "homepage": "https://github.com/ungoogled-software/ungoogled-chromium-windows",
     "icon": "icons/ungoogledchromium-ungoogledchromium.png"
@@ -34,7 +34,7 @@
   {
     "id": "Waterfox.Waterfox",
     "name": "Waterfox",
-    "version": "6.7.8",
+    "version": "6.7.9",
     "category": "Browsers",
     "homepage": "https://www.waterfox.net/",
     "icon": "icons/waterfox-waterfox.ico"
@@ -42,7 +42,7 @@
   {
     "id": "Element.Element",
     "name": "Element",
-    "version": "1.12.35",
+    "version": "1.12.36",
     "category": "Communication",
     "homepage": "https://element.io/download",
     "icon": "icons/element-element.png"
@@ -66,7 +66,7 @@
   {
     "id": "Mozilla.Thunderbird",
     "name": "Mozilla Thunderbird (en-US)",
-    "version": "160.0",
+    "version": "161.0",
     "category": "Communication",
     "homepage": "https://www.thunderbird.net/",
     "icon": "icons/mozilla-thunderbird.ico"
@@ -122,7 +122,7 @@
   {
     "id": "KDE.Krita",
     "name": "Krita",
-    "version": "5.3.4.1",
+    "version": "5.3.5.0",
     "category": "Design",
     "homepage": "https://krita.org/",
     "icon": "icons/kde-krita.ico"
@@ -170,7 +170,7 @@
   {
     "id": "GitHub.GitHubDesktop",
     "name": "GitHub Desktop",
-    "version": "3.7.0",
+    "version": "3.7.1",
     "category": "Development",
     "homepage": "https://github.com/apps/desktop",
     "icon": "icons/github-githubdesktop.png"
@@ -242,7 +242,7 @@
   {
     "id": "astral-sh.uv",
     "name": "uv",
-    "version": "0.13.9",
+    "version": "0.13.10",
     "category": "Development",
     "homepage": "https://github.com/astral-sh/uv",
     "icon": "icons/astral-sh-uv.png"
@@ -266,7 +266,7 @@
   {
     "id": "yt-dlp.yt-dlp",
     "name": "yt-dlp",
-    "version": "2026.10.26",
+    "version": "2026.11.23",
     "category": "Development",
     "homepage": "https://github.com/yt-dlp/yt-dlp",
     "icon": "icons/yt-dlp-yt-dlp.png"
@@ -274,7 +274,7 @@
   {
     "id": "LocalSend.LocalSend",
     "name": "LocalSend",
-    "version": "1.18.2",
+    "version": "1.19.0",
     "category": "File Sharing",
     "homepage": "https://localsend.org/",
     "icon": "icons/localsend-localsend.png"
@@ -290,7 +290,7 @@
   {
     "id": "qBittorrent.qBittorrent",
     "name": "qBittorrent",
-    "version": "5.3.0",
+    "version": "5.3.1",
     "category": "File Sharing",
     "homepage": "https://www.qbittorrent.org/",
     "icon": "icons/qbittorrent-qbittorrent.ico"
@@ -306,7 +306,7 @@
   {
     "id": "ShareX.ShareX",
     "name": "ShareX",
-    "version": "22.4.0",
+    "version": "22.5.0",
     "category": "File Sharing",
     "homepage": "https://getsharex.com/",
     "icon": "icons/sharex-sharex.png"
@@ -378,7 +378,7 @@
   {
     "id": "OBSProject.OBSStudio",
     "name": "OBS Studio",
-    "version": "33.0.1",
+    "version": "33.0.3",
     "category": "Media",
     "homepage": "https://obsproject.com/",
     "icon": "icons/obsproject-obsstudio.png"
@@ -514,7 +514,7 @@
   {
     "id": "TorProject.TorBrowser",
     "name": "Tor Browser",
-    "version": "16.0.1",
+    "version": "16.0.3",
     "category": "Security",
     "homepage": "https://www.torproject.org/",
     "icon": "icons/torproject-torbrowser.ico"
@@ -578,7 +578,7 @@
   {
     "id": "cURL.cURL",
     "name": "cURL",
-    "version": "8.23.0.9",
+    "version": "8.23.0.10",
     "category": "Utilities",
     "homepage": "https://curl.se/",
     "icon": "icons/curl-curl.ico"

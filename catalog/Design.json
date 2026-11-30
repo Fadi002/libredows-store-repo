@@ -152,7 +152,7 @@
   {
     "id": "KDE.Krita",
     "name": "Krita",
-    "version": "5.3.4.1",
+    "version": "5.3.5.0",
     "publisher": "Krita Foundation",
     "description": "Krita is a professional FREE and open source painting program. It is made by artists that want to see affordable art tools for everyone.",
     "license": "GPL-3.0",
@@ -167,10 +167,10 @@
       "sketching"
     ],
     "installer": {
-      "url": "https://download.kde.org/stable/krita/5.3.4.1/krita-x64-5.3.4.1-setup.exe",
+      "url": "https://download.kde.org/stable/krita/5.3.5/krita-x64-5.3.5-setup.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "025523CF1751FF209FAF7ECFE1CFF851F2CDAB64ACB8C555B307B349AD56CE8F",
+      "sha256": "C21930C3D409519A873D3DE9793068DF954C21A4209C3AC42EF7732F82BEAF27",
       "silentArgs": "/S"
     },
     "icon": {

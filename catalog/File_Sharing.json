@@ -2,7 +2,7 @@
   {
     "id": "LocalSend.LocalSend",
     "name": "LocalSend",
-    "version": "1.18.2",
+    "version": "1.19.0",
     "publisher": "Tien Do Nam",
     "description": "Share files to nearby devices. Free, open source, cross-platform. An open source cross-platform alternative to AirDrop.",
     "license": "Apache-2.0",
@@ -19,10 +19,10 @@
       "wifi"
     ],
     "installer": {
-      "url": "https://github.com/localsend/localsend/releases/download/v1.18.2/LocalSend-1.18.2-windows-x86-64.exe",
+      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-windows-x86-64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "122783E6ABB4B0A1F1603D896F46A03AEDA3004479EBD3175CAB4DDAC6B60919",
+      "sha256": "0DF76352124634C8D998867B813CB5AE96613F4A3B6E52D8D3E497DBA63C01E0",
       "silentArgs": "/S"
     },
     "icon": {
@@ -61,7 +61,7 @@
   {
     "id": "qBittorrent.qBittorrent",
     "name": "qBittorrent",
-    "version": "5.3.0",
+    "version": "5.3.1",
     "publisher": "The qBittorrent project",
     "description": "Free and reliable P2P Bittorent client.",
     "license": "GPL-3.0",
@@ -79,10 +79,10 @@
       "upload"
     ],
     "installer": {
-      "url": "https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.0/qbittorrent_5.3.0_x64_setup.exe/download",
+      "url": "https://sourceforge.net/projects/qbittorrent/files/qbittorrent-win32/qbittorrent-5.3.1/qbittorrent_5.3.1_x64_setup.exe/download",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "AFF5B3BDC00D6E5773D6099BA30F9696DD3DFD1669AB0F64CE5C4E7168486436",
+      "sha256": "836D0F415FDF195CB861A3BC88AC603D2BF4480F78A334D512AD0E458E7C8DB5",
       "silentArgs": "/S"
     },
     "icon": {
@@ -125,7 +125,7 @@
   {
     "id": "ShareX.ShareX",
     "name": "ShareX",
-    "version": "22.4.0",
+    "version": "22.5.0",
     "publisher": "ShareX Team",
     "description": "Screen capture, file sharing and productivity tool",
     "license": "GPL-3.0",
@@ -148,10 +148,10 @@
       "upload"
     ],
     "installer": {
-      "url": "https://github.com/ShareX/ShareX/releases/download/v22.4.0/ShareX-22.4.0-setup-x64.exe",
+      "url": "https://github.com/ShareX/ShareX/releases/download/v22.5.0/ShareX-22.5.0-setup-x64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "5FAC6EE58600976586D706F164B0F8A992FFF7679BF2724A1F678C4A63894A8E",
+      "sha256": "0AC699FDE6D29C53EC135864509A7B802FA2E9004484F34165095E5A744D4C0F",
       "silentArgs": "/S"
     },
     "icon": {

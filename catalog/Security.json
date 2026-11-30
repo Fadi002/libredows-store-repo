@@ -215,7 +215,7 @@
   {
     "id": "TorProject.TorBrowser",
     "name": "Tor Browser",
-    "version": "16.0.1",
+    "version": "16.0.3",
     "publisher": "Tor Project",
     "description": "Protect yourself against tracking, surveillance, and censorship.",
     "license": "MPL-2.0",
@@ -236,10 +236,10 @@
       "web-browser"
     ],
     "installer": {
-      "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.1/tor-browser-windows-x86_64-portable-16.0.1.exe",
+      "url": "https://archive.torproject.org/tor-package-archive/torbrowser/16.0.3/tor-browser-windows-x86_64-portable-16.0.3.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "FBEF840BA111409213DEC2291E3594A43B82525545CDEF0490A5750F24F5F232",
+      "sha256": "824EECB64BEA43D9F312F375D8601563958493909FFD6C3F2372BCC13DA5284A",
       "silentArgs": "/S"
     },
     "icon": {

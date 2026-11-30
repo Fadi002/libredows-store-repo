@@ -160,7 +160,7 @@
   {
     "id": "OBSProject.OBSStudio",
     "name": "OBS Studio",
-    "version": "33.0.1",
+    "version": "33.0.3",
     "publisher": "OBS Project",
     "description": "Free and open source software for video recording and live streaming.",
     "license": "GPL-2.0",
@@ -177,10 +177,10 @@
       "video-recording"
     ],
     "installer": {
-      "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.1/OBS-Studio-33.0.1-Windows-x64-Installer.exe",
-      "type": "nullsoft",
+      "url": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-x64-Installer.exe",
+      "type": "exe",
       "architecture": "x64",
-      "sha256": "37ECDE4D9A28E8AEEB07623C8469B5D558EB264E02CCF435BB859891C401758B",
+      "sha256": "700BE33C01468C2A1E43820BBCC49BA914F570F0F82250022BB680FBA43B2A67",
       "silentArgs": "/S"
     },
     "icon": {
