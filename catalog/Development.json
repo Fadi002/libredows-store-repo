@@ -2,7 +2,7 @@
   {
     "id": "DBeaver.DBeaver.Community",
     "name": "DBeaver",
-    "version": "26.2.5",
+    "version": "26.3.0",
     "publisher": "DBeaver Corp",
     "description": "Free Universal Database Tool",
     "license": "Apache-2.0",
@@ -27,10 +27,10 @@
       "tool"
     ],
     "installer": {
-      "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5/dbeaver-ce-26.2.5-windows-x86_64.exe",
+      "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "8CCE0A921EF3E0F43DD13357304BD0C18EFF1CFCBF52F848DB8F854AF469CCE3",
+      "sha256": "F424AF7D2B86857F7AD5B10C070CA5260F8F6EF0D53196ED6433B1104630868D",
       "silentArgs": "/S"
     },
     "icon": {
@@ -41,7 +41,7 @@
   {
     "id": "Git.Git",
     "name": "Git",
-    "version": "2.56.1",
+    "version": "2.56.1.2",
     "publisher": "The Git Development Community",
     "description": "A free and open source distributed version control system",
     "license": "GPL-2.0",
@@ -52,10 +52,10 @@
       "vcs"
     ],
     "installer": {
-      "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe",
+      "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "C330C72E10B408CC39994BFEFDB63542B0D93D21699325C3E0BD874AF8A5A559",
+      "sha256": "4666C08263A3D9E2B2631CC27A4B4B4FAC67CE9815470B8FE10219DC09BD8B1F",
       "silentArgs": "/SP- /VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
     },
     "icon": {
@@ -66,7 +66,7 @@
   {
     "id": "GitHub.GitHubDesktop",
     "name": "GitHub Desktop",
-    "version": "3.7.1",
+    "version": "3.7.2",
     "publisher": "GitHub, Inc.",
     "description": "Focus on what matters instead of fighting with Git.",
     "license": "MIT",
@@ -77,10 +77,10 @@
       "github"
     ],
     "installer": {
-      "url": "https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktopSetup-x64.msi",
+      "url": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktopSetup-x64.msi",
       "type": "wix",
       "architecture": "x64",
-      "sha256": "75AA838AB0956A5C28E4F34A3BFEE26D5E7EED115000146513766C2D1A2F06A1",
+      "sha256": "0EFF41BCEE2223B921731DFCCB3AB40DDFBCF3237976C40B9BC08C3081C72539",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -148,7 +148,7 @@
   {
     "id": "HeidiSQL.HeidiSQL",
     "name": "HeidiSQL",
-    "version": "12.22.0.7382",
+    "version": "12.23.0.7453",
     "publisher": "Ansgar Becker",
     "description": "A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL and SQLite, written in Delphi",
     "license": "GPL-2.0",
@@ -169,10 +169,10 @@
       "sqlite"
     ],
     "installer": {
-      "url": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.22/HeidiSQL_12.22.0.7382_Setup.exe",
+      "url": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.23/HeidiSQL_12.23.0.7453_Setup.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "468055814DCEDC057821F2692D28CFDDE181332265240538B9ACB320CAE49904",
+      "sha256": "4304EA8A221E37685A2E9B0D000208CDDAB4C380EC0E316802AB6E247BDB28B8",
       "silentArgs": "/S"
     },
     "icon": {
@@ -211,7 +211,7 @@
   {
     "id": "OpenJS.NodeJS.LTS",
     "name": "Node.js (LTS)",
-    "version": "26.13.1",
+    "version": "26.14.0",
     "publisher": "Node.js Foundation",
     "description": "Run JavaScript Everywhere",
     "license": "MIT",
@@ -233,10 +233,10 @@
       "v8"
     ],
     "installer": {
-      "url": "https://nodejs.org/dist/v26.13.1/node-v26.13.1-x64.msi",
+      "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
       "type": "msi",
       "architecture": "x64",
-      "sha256": "0398CED8446E119478C724D1AA37C5AFD6AA1A76FCEAB12787EB9714C5ED8B45",
+      "sha256": "15733229F9D24A1F152926EC7FE0ECDE91060DF53F260EEF24DDCB24767237C5",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -328,7 +328,7 @@
   {
     "id": "astral-sh.uv",
     "name": "uv",
-    "version": "0.13.10",
+    "version": "0.13.13",
     "publisher": "Astral Software Inc.",
     "description": "An extremely fast Python package and project manager, written in Rust.",
     "license": "Apache-2.0 or MIT",
@@ -338,10 +338,10 @@
       "python"
     ],
     "installer": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-pc-windows-msvc.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "297B3881FE1ADFB922BECC2C1613202ABB41DC83EA5FF43D472AA087CA1F8683",
+      "sha256": "B656D0FEE47BFAC6D2656743C74131B248AAADCFA7359FA0B0C05B07D8ED576A",
       "silentArgs": ""
     },
     "icon": {
@@ -413,7 +413,7 @@
   {
     "id": "yt-dlp.yt-dlp",
     "name": "yt-dlp",
-    "version": "2026.11.23",
+    "version": "2026.12.06",
     "publisher": "yt-dlp",
     "description": "A feature-rich command-line audio/video downloader.",
     "license": "Unlicense",
@@ -435,10 +435,10 @@
       "ytdlp"
     ],
     "installer": {
-      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe",
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "622ED48023CAC1DAA52A3BF3A6AC38F03514DE214B5F0FA069389FD0F6D17E5C",
+      "sha256": "AC8ABEF21E2C2A6A341CFF7969B05497AAD40390B22BEB5AB1BD1CDCF8792DF5",
       "silentArgs": "/S"
     },
     "icon": {

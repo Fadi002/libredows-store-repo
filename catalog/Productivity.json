@@ -41,7 +41,7 @@
   {
     "id": "AppFlowy.AppFlowy",
     "name": "AppFlowy",
-    "version": "0.15.1",
+    "version": "0.15.2",
     "publisher": "AppFlowy-IO",
     "description": "The Open Source Alternative To Notion.",
     "license": "AGPL-3.0",
@@ -66,10 +66,10 @@
       "wiki"
     ],
     "installer": {
-      "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-windows-x86_64.exe",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-windows-x86_64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "7CA3952D876B2226B506156131EF390C5130C9372E974011649D90AC15094721",
+      "sha256": "F9A235B91B527EA0C88782A1AC2F25670C90DB366FCDCB4B5B50A446C3DFE61B",
       "silentArgs": "/sp- /verysilent /norestart"
     },
     "icon": {
@@ -112,7 +112,7 @@
   {
     "id": "MarkText.MarkText",
     "name": "MarkText",
-    "version": "0.23.0",
+    "version": "0.24.0",
     "publisher": "Jocs",
     "description": "A simple and elegant Markdown editor focused on speed and usability.",
     "license": "MIT",
@@ -123,10 +123,10 @@
       "markdown"
     ],
     "installer": {
-      "url": "https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-x64-0.23.0-setup.exe",
+      "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0-setup.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "49BF66035F92072CE7DD8FA2F88B91F7036D674C05F872355A2D6E366FC53964",
+      "sha256": "5570FB9158E05C81AC7903CE5E8A8E9EAC11B33EA0E834C9F10BA1FDFE3D8FEC",
       "silentArgs": "/S"
     },
     "icon": {

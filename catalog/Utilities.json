@@ -47,14 +47,15 @@
     "homepage": "https://etcher.balena.io/",
     "category": "Utilities",
     "tags": [
-      "boot",
-      "dd",
-      "flash",
-      "format",
-      "image",
-      "img",
-      "iso",
-      "usb"
+      "usb-boot-drive",
+      "sd-card-flasher",
+      "disk-formatter",
+      "disk-flashing",
+      "os-image-flasher",
+      "operating-system-image-flasher",
+      "img-flasher",
+      "iso-flasher",
+      "usb-flashing"
     ],
     "installer": {
       "url": "https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9.Setup.exe",
@@ -202,7 +203,7 @@
   {
     "id": "cURL.cURL",
     "name": "cURL",
-    "version": "8.23.0.10",
+    "version": "8.23.0.11",
     "publisher": "curl",
     "description": "Command line tool and library for transferring data with URLs",
     "license": "Freeware",
@@ -210,10 +211,10 @@
     "category": "Utilities",
     "tags": [],
     "installer": {
-      "url": "https://curl.se/windows/dl-8.23.0_10/curl-8.23.0_10-win64-mingw.zip",
+      "url": "https://curl.se/windows/dl-8.23.0_11/curl-8.23.0_11-win64-mingw.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "7157104332C15C80EDBA0359446584CB317C63F4C3CF5E569B76ECAD5AA0E197",
+      "sha256": "95E9A72971C5E84DDF601884ABDCC05E7EB6C2507100133283AA79E83C8CB610",
       "silentArgs": ""
     },
     "icon": {

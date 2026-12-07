@@ -2,7 +2,7 @@
   {
     "id": "Brave.Brave",
     "name": "Brave",
-    "version": "158.1.100.58",
+    "version": "158.1.100.62",
     "category": "Browsers",
     "homepage": "https://brave.com/download",
     "icon": "icons/brave-brave.png"
@@ -18,7 +18,7 @@
   {
     "id": "Mozilla.Firefox",
     "name": "Mozilla Firefox (en-US)",
-    "version": "160.0.1",
+    "version": "161.0.1",
     "category": "Browsers",
     "homepage": "https://www.mozilla.org/firefox/",
     "icon": "icons/mozilla-firefox.ico"
@@ -26,7 +26,7 @@
   {
     "id": "UngoogledChromium.UngoogledChromium",
     "name": "Ungoogled Chromium",
-    "version": "158.0.8127.88-1.1",
+    "version": "158.0.8127.107-1.1",
     "category": "Browsers",
     "homepage": "https://github.com/ungoogled-software/ungoogled-chromium-windows",
     "icon": "icons/ungoogledchromium-ungoogledchromium.png"
@@ -34,7 +34,7 @@
   {
     "id": "Waterfox.Waterfox",
     "name": "Waterfox",
-    "version": "6.7.9",
+    "version": "6.7.10",
     "category": "Browsers",
     "homepage": "https://www.waterfox.net/",
     "icon": "icons/waterfox-waterfox.ico"
@@ -58,7 +58,7 @@
   {
     "id": "Mattermost.MattermostDesktop",
     "name": "Mattermost",
-    "version": "6.4.0",
+    "version": "6.4.1",
     "category": "Communication",
     "homepage": "https://mattermost.com/apps/",
     "icon": "icons/mattermost-mattermostdesktop.png"
@@ -74,7 +74,7 @@
   {
     "id": "RocketChat.RocketChat",
     "name": "Rocket.Chat",
-    "version": "4.19.3",
+    "version": "4.19.5",
     "category": "Communication",
     "homepage": "https://rocket.chat/",
     "icon": "icons/rocketchat-rocketchat.png"
@@ -98,7 +98,7 @@
   {
     "id": "FreeCAD.FreeCAD",
     "name": "FreeCAD",
-    "version": "1.1.4",
+    "version": "26.3",
     "category": "Design",
     "homepage": "https://www.freecad.org/downloads.php",
     "icon": "icons/freecad-freecad.png"
@@ -154,7 +154,7 @@
   {
     "id": "DBeaver.DBeaver.Community",
     "name": "DBeaver",
-    "version": "26.2.5",
+    "version": "26.3.0",
     "category": "Development",
     "homepage": "https://dbeaver.io/download/",
     "icon": "icons/dbeaver-dbeaver-community.png"
@@ -162,7 +162,7 @@
   {
     "id": "Git.Git",
     "name": "Git",
-    "version": "2.56.1",
+    "version": "2.56.1.2",
     "category": "Development",
     "homepage": "https://gitforwindows.org/",
     "icon": "icons/git-git.png"
@@ -170,7 +170,7 @@
   {
     "id": "GitHub.GitHubDesktop",
     "name": "GitHub Desktop",
-    "version": "3.7.1",
+    "version": "3.7.2",
     "category": "Development",
     "homepage": "https://github.com/apps/desktop",
     "icon": "icons/github-githubdesktop.png"
@@ -194,7 +194,7 @@
   {
     "id": "HeidiSQL.HeidiSQL",
     "name": "HeidiSQL",
-    "version": "12.22.0.7382",
+    "version": "12.23.0.7453",
     "category": "Development",
     "homepage": "https://www.heidisql.com/",
     "icon": "icons/heidisql-heidisql.png"
@@ -210,7 +210,7 @@
   {
     "id": "OpenJS.NodeJS.LTS",
     "name": "Node.js (LTS)",
-    "version": "26.13.1",
+    "version": "26.14.0",
     "category": "Development",
     "homepage": "https://nodejs.org/",
     "icon": "icons/openjs-nodejs-lts.png"
@@ -242,7 +242,7 @@
   {
     "id": "astral-sh.uv",
     "name": "uv",
-    "version": "0.13.10",
+    "version": "0.13.13",
     "category": "Development",
     "homepage": "https://github.com/astral-sh/uv",
     "icon": "icons/astral-sh-uv.png"
@@ -266,7 +266,7 @@
   {
     "id": "yt-dlp.yt-dlp",
     "name": "yt-dlp",
-    "version": "2026.11.23",
+    "version": "2026.12.06",
     "category": "Development",
     "homepage": "https://github.com/yt-dlp/yt-dlp",
     "icon": "icons/yt-dlp-yt-dlp.png"
@@ -282,7 +282,7 @@
   {
     "id": "Nextcloud.NextcloudDesktop",
     "name": "Nextcloud",
-    "version": "35.0.3",
+    "version": "35.0.5",
     "category": "File Sharing",
     "homepage": "https://nextcloud.com/",
     "icon": "icons/nextcloud-nextclouddesktop.png"
@@ -418,7 +418,7 @@
   {
     "id": "AppFlowy.AppFlowy",
     "name": "AppFlowy",
-    "version": "0.15.1",
+    "version": "0.15.2",
     "category": "Productivity",
     "homepage": "https://github.com/AppFlowy-IO/AppFlowy",
     "icon": "icons/appflowy-appflowy.png"
@@ -434,7 +434,7 @@
   {
     "id": "MarkText.MarkText",
     "name": "MarkText",
-    "version": "0.23.0",
+    "version": "0.24.0",
     "category": "Productivity",
     "homepage": "https://github.com/marktext",
     "icon": "icons/marktext-marktext.png"
@@ -578,7 +578,7 @@
   {
     "id": "cURL.cURL",
     "name": "cURL",
-    "version": "8.23.0.10",
+    "version": "8.23.0.11",
     "category": "Utilities",
     "homepage": "https://curl.se/",
     "icon": "icons/curl-curl.ico"

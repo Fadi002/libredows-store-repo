@@ -1,12 +1,12 @@
 {
   "version": "1.1",
-  "generated": "2026-11-30T12:28:41Z",
+  "generated": "2026-12-07T12:14:53Z",
   "total": 84,
   "apps": [
     {
       "id": "Brave.Brave",
       "name": "Brave",
-      "version": "158.1.100.58",
+      "version": "158.1.100.62",
       "publisher": "Brave Software Inc",
       "description": "Secure, Fast & Private Web Browser with Adblocker",
       "license": "MPL-2.0",
@@ -21,10 +21,10 @@
         "webpage"
       ],
       "installer": {
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.58/BraveBrowserStandaloneSilentSetup.exe",
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.100.62/BraveBrowserStandaloneSilentSetup.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "73D1280104A08CC23FCFC6EE9026E22D927575090E9B58A26682672BBE5B8523",
+        "sha256": "0714ED0C3D0476A9EB5EBC46ACDE5B31C0BCEC997D59D5A941AF850712ADF705",
         "silentArgs": "/S"
       },
       "icon": {
@@ -67,7 +67,7 @@
     {
       "id": "Mozilla.Firefox",
       "name": "Mozilla Firefox (en-US)",
-      "version": "160.0.1",
+      "version": "161.0.1",
       "publisher": "Mozilla",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "license": "MPL-2.0",
@@ -84,10 +84,10 @@
         "webpage"
       ],
       "installer": {
-        "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/160.0.1/win64/en-US/Firefox%20Setup%20160.0.1.exe",
+        "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win64/en-US/Firefox%20Setup%20161.0.1.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "768E29619F3463C157F20C5AB1E4D480ACFB0D84F1A39EE60EF3151FED91CEB2",
+        "sha256": "49A1848F084113096369BB5AD24747A0ADBC1AEDC308218FD3B0AF29349849C2",
         "silentArgs": "/S /PreventRebootRequired=true"
       },
       "icon": {
@@ -98,7 +98,7 @@
     {
       "id": "UngoogledChromium.UngoogledChromium",
       "name": "Ungoogled Chromium",
-      "version": "158.0.8127.88-1.1",
+      "version": "158.0.8127.107-1.1",
       "publisher": "ungoogled-software",
       "description": "Windows packaging for ungoogled-chromium",
       "license": "BSD-3-Clause",
@@ -106,7 +106,7 @@
       "category": "Browsers",
       "tags": [],
       "installer": {
-        "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.88-1.1/ungoogled-chromium_158.0.8127.88-1.1_installer_x64.exe",
+        "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/158.0.8127.107-1.1/ungoogled-chromium_158.0.8127.107-1.1_installer_x64.exe",
         "type": "exe",
         "architecture": "x64",
         "sha256": "",
@@ -120,7 +120,7 @@
     {
       "id": "Waterfox.Waterfox",
       "name": "Waterfox",
-      "version": "6.7.9",
+      "version": "6.7.10",
       "publisher": "BrowserWorks",
       "description": "Fast and Private Web Browser",
       "license": "MPL-2.0",
@@ -139,10 +139,10 @@
         "web-browser"
       ],
       "installer": {
-        "url": "https://cdn.waterfox.com/waterfox/releases/6.7.9/WINNT_x86_64/Waterfox%20Setup%206.7.9.exe",
+        "url": "https://cdn.waterfox.com/waterfox/releases/6.7.10/WINNT_x86_64/Waterfox%20Setup%206.7.10.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "AF22007154E320157DD360D3D6C6907826D7147495CC29251A216F54A9D00788",
+        "sha256": "E56BF5A9D7869B8DBC821BC82D6A2EABE9C27EADFEC31DA48A623E51BC3D6212",
         "silentArgs": "-ms"
       },
       "icon": {
@@ -219,7 +219,7 @@
     {
       "id": "Mattermost.MattermostDesktop",
       "name": "Mattermost",
-      "version": "6.4.0",
+      "version": "6.4.1",
       "publisher": "Mattermost, Inc.",
       "description": "Access your Mattermost instance with your credentials using the desktop app",
       "license": "Apache-2.0",
@@ -237,10 +237,10 @@
         "working"
       ],
       "installer": {
-        "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-win-x64.msi",
+        "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-win-x64.msi",
         "type": "msi",
         "architecture": "x64",
-        "sha256": "6E08729149E88091FA79BF29B41BA550F2727E89D6D4E7BC99E2DDC275D9B98B",
+        "sha256": "EAD655B5A4968B5AEAEB767576DE1FD9DB30983B403AB2999623640BA031177F",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -276,7 +276,7 @@
     {
       "id": "RocketChat.RocketChat",
       "name": "Rocket.Chat",
-      "version": "4.19.3",
+      "version": "4.19.5",
       "publisher": "Rocket.Chat Support",
       "description": "Rocket.Chat is the leading open source team chat software solution. Free, unlimited and completely customizable with on-premises and SaaS cloud hosting.",
       "license": "MIT",
@@ -294,10 +294,10 @@
         "video-conference"
       ],
       "installer": {
-        "url": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.3/rocketchat-4.19.3-win-x64.exe",
+        "url": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-win-x64.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "3E0A321DC4CD04504D867E900D01ED3C7DC5637AAC9C6AE63F6230AA1EB788D3",
+        "sha256": "0A84F09C3F9773C2D80B6FC3A0F3A270BE43EA27A292B1C8A7A1A3C1E3CCBD7B",
         "silentArgs": "/S"
       },
       "icon": {
@@ -366,7 +366,7 @@
     {
       "id": "FreeCAD.FreeCAD",
       "name": "FreeCAD",
-      "version": "1.1.4",
+      "version": "26.3",
       "publisher": "FreeCAD Team",
       "description": "A general purpose open source parametric 3D CAD modeler",
       "license": "LGPL-2.0-or-later",
@@ -379,10 +379,10 @@
         "engineering"
       ],
       "installer": {
-        "url": "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Windows-x86_64-py311-installer.exe",
+        "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "845F7101D33FAF257A82A0CADC5F4F3804441F46EE493EB32B92FCF9C7147A24",
+        "sha256": "C5D515F2C1266C986F0F4CB319AE6E6ACE7CE83C4FD9D1FD5DB3D5D41DAECD0B",
         "silentArgs": "/S"
       },
       "icon": {
@@ -571,7 +571,7 @@
     {
       "id": "DBeaver.DBeaver.Community",
       "name": "DBeaver",
-      "version": "26.2.5",
+      "version": "26.3.0",
       "publisher": "DBeaver Corp",
       "description": "Free Universal Database Tool",
       "license": "Apache-2.0",
@@ -596,10 +596,10 @@
         "tool"
       ],
       "installer": {
-        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5/dbeaver-ce-26.2.5-windows-x86_64.exe",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "8CCE0A921EF3E0F43DD13357304BD0C18EFF1CFCBF52F848DB8F854AF469CCE3",
+        "sha256": "F424AF7D2B86857F7AD5B10C070CA5260F8F6EF0D53196ED6433B1104630868D",
         "silentArgs": "/S"
       },
       "icon": {
@@ -610,7 +610,7 @@
     {
       "id": "Git.Git",
       "name": "Git",
-      "version": "2.56.1",
+      "version": "2.56.1.2",
       "publisher": "The Git Development Community",
       "description": "A free and open source distributed version control system",
       "license": "GPL-2.0",
@@ -621,10 +621,10 @@
         "vcs"
       ],
       "installer": {
-        "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/Git-2.56.1-64-bit.exe",
+        "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "C330C72E10B408CC39994BFEFDB63542B0D93D21699325C3E0BD874AF8A5A559",
+        "sha256": "4666C08263A3D9E2B2631CC27A4B4B4FAC67CE9815470B8FE10219DC09BD8B1F",
         "silentArgs": "/SP- /VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
       },
       "icon": {
@@ -635,7 +635,7 @@
     {
       "id": "GitHub.GitHubDesktop",
       "name": "GitHub Desktop",
-      "version": "3.7.1",
+      "version": "3.7.2",
       "publisher": "GitHub, Inc.",
       "description": "Focus on what matters instead of fighting with Git.",
       "license": "MIT",
@@ -646,10 +646,10 @@
         "github"
       ],
       "installer": {
-        "url": "https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktopSetup-x64.msi",
+        "url": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktopSetup-x64.msi",
         "type": "wix",
         "architecture": "x64",
-        "sha256": "75AA838AB0956A5C28E4F34A3BFEE26D5E7EED115000146513766C2D1A2F06A1",
+        "sha256": "0EFF41BCEE2223B921731DFCCB3AB40DDFBCF3237976C40B9BC08C3081C72539",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -717,7 +717,7 @@
     {
       "id": "HeidiSQL.HeidiSQL",
       "name": "HeidiSQL",
-      "version": "12.22.0.7382",
+      "version": "12.23.0.7453",
       "publisher": "Ansgar Becker",
       "description": "A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL and SQLite, written in Delphi",
       "license": "GPL-2.0",
@@ -738,10 +738,10 @@
         "sqlite"
       ],
       "installer": {
-        "url": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.22/HeidiSQL_12.22.0.7382_Setup.exe",
+        "url": "https://github.com/HeidiSQL/HeidiSQL/releases/download/v12.23/HeidiSQL_12.23.0.7453_Setup.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "468055814DCEDC057821F2692D28CFDDE181332265240538B9ACB320CAE49904",
+        "sha256": "4304EA8A221E37685A2E9B0D000208CDDAB4C380EC0E316802AB6E247BDB28B8",
         "silentArgs": "/S"
       },
       "icon": {
@@ -780,7 +780,7 @@
     {
       "id": "OpenJS.NodeJS.LTS",
       "name": "Node.js (LTS)",
-      "version": "26.13.1",
+      "version": "26.14.0",
       "publisher": "Node.js Foundation",
       "description": "Run JavaScript Everywhere",
       "license": "MIT",
@@ -802,10 +802,10 @@
         "v8"
       ],
       "installer": {
-        "url": "https://nodejs.org/dist/v26.13.1/node-v26.13.1-x64.msi",
+        "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
         "type": "msi",
         "architecture": "x64",
-        "sha256": "0398CED8446E119478C724D1AA37C5AFD6AA1A76FCEAB12787EB9714C5ED8B45",
+        "sha256": "15733229F9D24A1F152926EC7FE0ECDE91060DF53F260EEF24DDCB24767237C5",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -897,7 +897,7 @@
     {
       "id": "astral-sh.uv",
       "name": "uv",
-      "version": "0.13.10",
+      "version": "0.13.13",
       "publisher": "Astral Software Inc.",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "license": "Apache-2.0 or MIT",
@@ -907,10 +907,10 @@
         "python"
       ],
       "installer": {
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-pc-windows-msvc.zip",
         "type": "zip",
         "architecture": "x64",
-        "sha256": "297B3881FE1ADFB922BECC2C1613202ABB41DC83EA5FF43D472AA087CA1F8683",
+        "sha256": "B656D0FEE47BFAC6D2656743C74131B248AAADCFA7359FA0B0C05B07D8ED576A",
         "silentArgs": ""
       },
       "icon": {
@@ -982,7 +982,7 @@
     {
       "id": "yt-dlp.yt-dlp",
       "name": "yt-dlp",
-      "version": "2026.11.23",
+      "version": "2026.12.06",
       "publisher": "yt-dlp",
       "description": "A feature-rich command-line audio/video downloader.",
       "license": "Unlicense",
@@ -1004,10 +1004,10 @@
         "ytdlp"
       ],
       "installer": {
-        "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe",
+        "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "622ED48023CAC1DAA52A3BF3A6AC38F03514DE214B5F0FA069389FD0F6D17E5C",
+        "sha256": "AC8ABEF21E2C2A6A341CFF7969B05497AAD40390B22BEB5AB1BD1CDCF8792DF5",
         "silentArgs": "/S"
       },
       "icon": {
@@ -1049,7 +1049,7 @@
     {
       "id": "Nextcloud.NextcloudDesktop",
       "name": "Nextcloud",
-      "version": "35.0.3",
+      "version": "35.0.5",
       "publisher": "Nextcloud GmbH",
       "description": "The Nextcloud Desktop Client is a tool to synchronize files from Nextcloud Server with your computer.",
       "license": "GPL-2.0",
@@ -1063,10 +1063,10 @@
         "utility"
       ],
       "installer": {
-        "url": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.3/Nextcloud-35.0.3-x64.msi",
+        "url": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5-x64.msi",
         "type": "msi",
         "architecture": "x64",
-        "sha256": "09DBAECD4585078F33CBCD62482FC244D2146A92AEEF2F3324A68478B12685D2",
+        "sha256": "E9E5D62E902AC5F713D919C4F7D2615DE6E38B9C763603427E11E5A524242879",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -1581,7 +1581,7 @@
     {
       "id": "AppFlowy.AppFlowy",
       "name": "AppFlowy",
-      "version": "0.15.1",
+      "version": "0.15.2",
       "publisher": "AppFlowy-IO",
       "description": "The Open Source Alternative To Notion.",
       "license": "AGPL-3.0",
@@ -1606,10 +1606,10 @@
         "wiki"
       ],
       "installer": {
-        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-windows-x86_64.exe",
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-windows-x86_64.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "7CA3952D876B2226B506156131EF390C5130C9372E974011649D90AC15094721",
+        "sha256": "F9A235B91B527EA0C88782A1AC2F25670C90DB366FCDCB4B5B50A446C3DFE61B",
         "silentArgs": "/sp- /verysilent /norestart"
       },
       "icon": {
@@ -1652,7 +1652,7 @@
     {
       "id": "MarkText.MarkText",
       "name": "MarkText",
-      "version": "0.23.0",
+      "version": "0.24.0",
       "publisher": "Jocs",
       "description": "A simple and elegant Markdown editor focused on speed and usability.",
       "license": "MIT",
@@ -1663,10 +1663,10 @@
         "markdown"
       ],
       "installer": {
-        "url": "https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-x64-0.23.0-setup.exe",
+        "url": "https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0-setup.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "49BF66035F92072CE7DD8FA2F88B91F7036D674C05F872355A2D6E366FC53964",
+        "sha256": "5570FB9158E05C81AC7903CE5E8A8E9EAC11B33EA0E834C9F10BA1FDFE3D8FEC",
         "silentArgs": "/S"
       },
       "icon": {
@@ -2056,14 +2056,15 @@
       "homepage": "https://etcher.balena.io/",
       "category": "Utilities",
       "tags": [
-        "boot",
-        "dd",
-        "flash",
-        "format",
-        "image",
-        "img",
-        "iso",
-        "usb"
+        "usb-boot-drive",
+        "sd-card-flasher",
+        "disk-formatter",
+        "disk-flashing",
+        "os-image-flasher",
+        "operating-system-image-flasher",
+        "img-flasher",
+        "iso-flasher",
+        "usb-flashing"
       ],
       "installer": {
         "url": "https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9.Setup.exe",
@@ -2211,7 +2212,7 @@
     {
       "id": "cURL.cURL",
       "name": "cURL",
-      "version": "8.23.0.10",
+      "version": "8.23.0.11",
       "publisher": "curl",
       "description": "Command line tool and library for transferring data with URLs",
       "license": "Freeware",
@@ -2219,10 +2220,10 @@
       "category": "Utilities",
       "tags": [],
       "installer": {
-        "url": "https://curl.se/windows/dl-8.23.0_10/curl-8.23.0_10-win64-mingw.zip",
+        "url": "https://curl.se/windows/dl-8.23.0_11/curl-8.23.0_11-win64-mingw.zip",
         "type": "zip",
         "architecture": "x64",
-        "sha256": "7157104332C15C80EDBA0359446584CB317C63F4C3CF5E569B76ECAD5AA0E197",
+        "sha256": "95E9A72971C5E84DDF601884ABDCC05E7EB6C2507100133283AA79E83C8CB610",
         "silentArgs": ""
       },
       "icon": {

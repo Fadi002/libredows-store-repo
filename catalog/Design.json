@@ -60,7 +60,7 @@
   {
     "id": "FreeCAD.FreeCAD",
     "name": "FreeCAD",
-    "version": "1.1.4",
+    "version": "26.3",
     "publisher": "FreeCAD Team",
     "description": "A general purpose open source parametric 3D CAD modeler",
     "license": "LGPL-2.0-or-later",
@@ -73,10 +73,10 @@
       "engineering"
     ],
     "installer": {
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.4/FreeCAD_1.1.4-Windows-x86_64-py311-installer.exe",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Windows-x86_64-installer.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "845F7101D33FAF257A82A0CADC5F4F3804441F46EE493EB32B92FCF9C7147A24",
+      "sha256": "C5D515F2C1266C986F0F4CB319AE6E6ACE7CE83C4FD9D1FD5DB3D5D41DAECD0B",
       "silentArgs": "/S"
     },
     "icon": {

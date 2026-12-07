@@ -33,7 +33,7 @@
   {
     "id": "Nextcloud.NextcloudDesktop",
     "name": "Nextcloud",
-    "version": "35.0.3",
+    "version": "35.0.5",
     "publisher": "Nextcloud GmbH",
     "description": "The Nextcloud Desktop Client is a tool to synchronize files from Nextcloud Server with your computer.",
     "license": "GPL-2.0",
@@ -47,10 +47,10 @@
       "utility"
     ],
     "installer": {
-      "url": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.3/Nextcloud-35.0.3-x64.msi",
+      "url": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5-x64.msi",
       "type": "msi",
       "architecture": "x64",
-      "sha256": "09DBAECD4585078F33CBCD62482FC244D2146A92AEEF2F3324A68478B12685D2",
+      "sha256": "E9E5D62E902AC5F713D919C4F7D2615DE6E38B9C763603427E11E5A524242879",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
