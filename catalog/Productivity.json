@@ -41,7 +41,7 @@
   {
     "id": "AppFlowy.AppFlowy",
     "name": "AppFlowy",
-    "version": "0.15.2",
+    "version": "0.15.3",
     "publisher": "AppFlowy-IO",
     "description": "The Open Source Alternative To Notion.",
     "license": "AGPL-3.0",
@@ -66,10 +66,10 @@
       "wiki"
     ],
     "installer": {
-      "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-windows-x86_64.exe",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-windows-x86_64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "F9A235B91B527EA0C88782A1AC2F25670C90DB366FCDCB4B5B50A446C3DFE61B",
+      "sha256": "F85E4313A6C34F5F58D31E4C4701943378EB69A323EB670261787014DA957D63",
       "silentArgs": "/sp- /verysilent /norestart"
     },
     "icon": {
@@ -169,7 +169,7 @@
   {
     "id": "StandardNotes.StandardNotes",
     "name": "Standard Notes",
-    "version": "3.202.0",
+    "version": "3.203.0",
     "publisher": "Standard Notes",
     "description": "An end-to-end encrypted notes app for digitalists and professionals.",
     "license": "AGPL-3.0",
@@ -187,10 +187,10 @@
       "standardnotes"
     ],
     "installer": {
-      "url": "https://github.com/standardnotes/app/releases/download/@standardnotes/desktop@3.202.0/standard-notes-3.202.0-win-x64.exe",
+      "url": "https://github.com/standardnotes/app/releases/download/@standardnotes/desktop@3.203.0/standard-notes-3.203.0-win-x64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "D69D93D098665C2B62A25AB45B72BDF983A4DAE9432EE071981AFCB61035761F",
+      "sha256": "2859C9BB9027C6800BD3C882770EF2FB1A172310481C4E9BC11D0D94F3DDC142",
       "silentArgs": "/S"
     },
     "icon": {

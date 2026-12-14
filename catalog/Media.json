@@ -126,7 +126,7 @@
   {
     "id": "clsid2.mpc-hc",
     "name": "MPC-HC",
-    "version": "2.8.5",
+    "version": "2.8.6",
     "publisher": "MPC-HC Team",
     "description": "MPC-HC is an extremely light-weight, open source media player for Windows. It supports all common video and audio file formats available for playback.",
     "license": "GPL-3.0",
@@ -146,10 +146,10 @@
       "video-player"
     ],
     "installer": {
-      "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.5/MPC-HC.2.8.5.x64.exe",
+      "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "EF3B3273130F5E4312E608DE0253BDC3B96187EF73655603719812973649437E",
+      "sha256": "12163AEEC51D62F8A2FA24ABEA08FF4FA38B4030BCF558241953D944594F25A9",
       "silentArgs": "/S"
     },
     "icon": {

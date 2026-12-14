@@ -66,7 +66,7 @@
   {
     "id": "GitHub.GitHubDesktop",
     "name": "GitHub Desktop",
-    "version": "3.7.2",
+    "version": "4.0.0",
     "publisher": "GitHub, Inc.",
     "description": "Focus on what matters instead of fighting with Git.",
     "license": "MIT",
@@ -77,10 +77,10 @@
       "github"
     ],
     "installer": {
-      "url": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktopSetup-x64.msi",
+      "url": "https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktopSetup-x64.msi",
       "type": "wix",
       "architecture": "x64",
-      "sha256": "0EFF41BCEE2223B921731DFCCB3AB40DDFBCF3237976C40B9BC08C3081C72539",
+      "sha256": "B382731B1BB897880BF4C09BB6892445A36E0829F8CA6588D2B2F7FD6799B9B5",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -91,7 +91,7 @@
   {
     "id": "GoLang.Go",
     "name": "Go Programming Language",
-    "version": "1.27.4",
+    "version": "1.27.5",
     "publisher": "https://go.dev",
     "description": "An open source programming language that makes it simple to build secure, scalable systems.",
     "license": "BSD-3-Clause",
@@ -105,10 +105,10 @@
       "programming-language"
     ],
     "installer": {
-      "url": "https://go.dev/dl/go1.27.4.windows-amd64.msi",
+      "url": "https://go.dev/dl/go1.27.5.windows-amd64.msi",
       "type": "msi",
       "architecture": "x64",
-      "sha256": "AE9E383A027AC83C227EFD0BE3173BF98BCCFA5D966A206DFF7998F4A3D8449C",
+      "sha256": "AA4CA18AE9A33BF7B2EF598CD761DF627B8B20F1ECA38B9E45EA57E65FD3D164",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -211,7 +211,7 @@
   {
     "id": "OpenJS.NodeJS.LTS",
     "name": "Node.js (LTS)",
-    "version": "26.14.0",
+    "version": "26.15.0",
     "publisher": "Node.js Foundation",
     "description": "Run JavaScript Everywhere",
     "license": "MIT",
@@ -233,10 +233,10 @@
       "v8"
     ],
     "installer": {
-      "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
+      "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi",
       "type": "msi",
       "architecture": "x64",
-      "sha256": "15733229F9D24A1F152926EC7FE0ECDE91060DF53F260EEF24DDCB24767237C5",
+      "sha256": "602CBDABC96EEE5791CE5240C335D93932787CE746D35A48016AC16DDD734CA4",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -277,7 +277,7 @@
   {
     "id": "Python.Python",
     "name": "Python 3.15",
-    "version": "3.15.2",
+    "version": "3.15.3",
     "publisher": "Python Software Foundation",
     "description": "A programming language that lets you work more quickly and integrate your systems more effectively.",
     "license": "PSF-2.0",
@@ -293,10 +293,10 @@
       "script"
     ],
     "installer": {
-      "url": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe",
+      "url": "https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe",
       "type": "burn",
       "architecture": "x64",
-      "sha256": "06E225A228191B0F4D1DCF6905FBB21BF9F6970D13A2EC63137AB9BEE76F15AA",
+      "sha256": "FE13FF24929B14629D05DF373260205465162C847E940ECD00AFE7A30B182403",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -328,7 +328,7 @@
   {
     "id": "astral-sh.uv",
     "name": "uv",
-    "version": "0.13.13",
+    "version": "0.13.15",
     "publisher": "Astral Software Inc.",
     "description": "An extremely fast Python package and project manager, written in Rust.",
     "license": "Apache-2.0 or MIT",
@@ -338,10 +338,10 @@
       "python"
     ],
     "installer": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "B656D0FEE47BFAC6D2656743C74131B248AAADCFA7359FA0B0C05B07D8ED576A",
+      "sha256": "ACD56D3AA1F34368C52F7F5D3230ABDF3E17F43247C396C0096821F5219B5C6C",
       "silentArgs": ""
     },
     "icon": {
@@ -413,7 +413,7 @@
   {
     "id": "yt-dlp.yt-dlp",
     "name": "yt-dlp",
-    "version": "2026.12.06",
+    "version": "2026.12.12",
     "publisher": "yt-dlp",
     "description": "A feature-rich command-line audio/video downloader.",
     "license": "Unlicense",
@@ -435,10 +435,10 @@
       "ytdlp"
     ],
     "installer": {
-      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe",
+      "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "AC8ABEF21E2C2A6A341CFF7969B05497AAD40390B22BEB5AB1BD1CDCF8792DF5",
+      "sha256": "4ECF269CF8D492DF9A1E5C8B52658A2B531BB18CB7739045229707FA3D8C76B6",
       "silentArgs": "/S"
     },
     "icon": {

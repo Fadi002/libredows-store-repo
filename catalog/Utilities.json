@@ -40,28 +40,28 @@
   {
     "id": "Balena.Etcher",
     "name": "balenaEtcher",
-    "version": "2.1.9",
+    "version": "2.1.12",
     "publisher": "Balena Ltd. <hello@balena.io>",
     "description": "Flash OS images to SD cards & USB drives, safely and easily.",
     "license": "Apache-2.0",
     "homepage": "https://etcher.balena.io/",
     "category": "Utilities",
     "tags": [
-      "usb-boot-drive",
-      "sd-card-flasher",
-      "disk-formatter",
       "disk-flashing",
-      "os-image-flasher",
-      "operating-system-image-flasher",
+      "disk-formatter",
       "img-flasher",
       "iso-flasher",
+      "operating-system-image-flasher",
+      "os-image-flasher",
+      "sd-card-flasher",
+      "usb-boot-drive",
       "usb-flashing"
     ],
     "installer": {
-      "url": "https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9.Setup.exe",
+      "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12.Setup.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "3FA63EA453E75C0338F8F1444B511F38DECDD002E17922A910AEC5E29B85B751",
+      "sha256": "6D05593B1B08AE886FF85C4BB70DB494D7C628538B18AECD54A436FCB19C078E",
       "silentArgs": "--silent"
     },
     "icon": {
@@ -203,7 +203,7 @@
   {
     "id": "cURL.cURL",
     "name": "cURL",
-    "version": "8.23.0.11",
+    "version": "8.24.0.1",
     "publisher": "curl",
     "description": "Command line tool and library for transferring data with URLs",
     "license": "Freeware",
@@ -211,10 +211,10 @@
     "category": "Utilities",
     "tags": [],
     "installer": {
-      "url": "https://curl.se/windows/dl-8.23.0_11/curl-8.23.0_11-win64-mingw.zip",
+      "url": "https://curl.se/windows/dl-8.24.0_1/curl-8.24.0_1-win64-mingw.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "95E9A72971C5E84DDF601884ABDCC05E7EB6C2507100133283AA79E83C8CB610",
+      "sha256": "12EBCFB9D525207A0857BEBBAA06E7D5864CCE0C862EA8B26AAA58EE70698D4A",
       "silentArgs": ""
     },
     "icon": {
@@ -323,9 +323,9 @@
   {
     "id": "Microsoft.PowerShell",
     "name": "PowerShell",
-    "version": "7.7.0.0",
+    "version": "7.7.1.0",
     "publisher": "Microsoft Corporation",
-    "description": "PowerShell is a cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework. PowerShell runs on Windows, Linux, and macOS.",
+    "description": "PowerShell is a cross-platform task automation solution made up of a command-line shell, a scripting language, and a configuration management framework.",
     "license": "MIT",
     "homepage": "https://microsoft.com/PowerShell",
     "category": "Utilities",
@@ -338,10 +338,10 @@
       "shell"
     ],
     "installer": {
-      "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/PowerShell-7.7.0.msixbundle",
-      "type": "msixbundle",
+      "url": "https://download.microsoft.com/download/a6b99c0d-6a1d-446b-8e1c-ff59228c5965/PowerShell-7.7.1.msixbundle",
+      "type": "msix",
       "architecture": "x64",
-      "sha256": "E00C349858C2D273F29485541ECE91617B435ACCDD5E3F156D68D5CB97740022",
+      "sha256": "5E53F222E28BD08AF2BD8C9F604CBE626F2452C275A53A6925EA069D5CF2C637",
       "silentArgs": ""
     },
     "icon": {
@@ -505,7 +505,7 @@
   {
     "id": "WinSCP.WinSCP",
     "name": "WinSCP",
-    "version": "6.7.1",
+    "version": "6.7.2",
     "publisher": "Martin Prikryl",
     "description": "Free SFTP, SCP, S3 and FTP client for Windows",
     "license": "GPL-3.0-or-later",
@@ -522,10 +522,10 @@
       "webdav"
     ],
     "installer": {
-      "url": "https://sourceforge.net/projects/winscp/files/WinSCP/6.7.1/WinSCP-6.7.1.msi/download",
+      "url": "https://sourceforge.net/projects/winscp/files/WinSCP/6.7.2/WinSCP-6.7.2.msi/download",
       "type": "wix",
       "architecture": "x86",
-      "sha256": "6F13955925447F0714BC8E6DE9E9BE7E59E5352422284C27F4FF0AD9C68CDA6C",
+      "sha256": "00C8596276AF5428BD0A79205B522AB760987AD7B38BD01BC0F7FE5143471C2E",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {

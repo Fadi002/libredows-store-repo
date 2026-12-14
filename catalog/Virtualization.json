@@ -22,7 +22,7 @@
       "silentArgs": "--silent"
     },
     "icon": {
-      "file": "icons/oracle-virtualbox.ico",
+      "file": "icons/oracle-virtualbox.png",
       "url": "https://icons.duckduckgo.com/ip3/www.virtualbox.org.ico"
     }
   }

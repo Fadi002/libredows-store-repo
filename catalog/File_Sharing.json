@@ -2,7 +2,7 @@
   {
     "id": "LocalSend.LocalSend",
     "name": "LocalSend",
-    "version": "1.19.0",
+    "version": "1.19.1",
     "publisher": "Tien Do Nam",
     "description": "Share files to nearby devices. Free, open source, cross-platform. An open source cross-platform alternative to AirDrop.",
     "license": "Apache-2.0",
@@ -19,10 +19,10 @@
       "wifi"
     ],
     "installer": {
-      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-windows-x86-64.exe",
+      "url": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-x86-64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "0DF76352124634C8D998867B813CB5AE96613F4A3B6E52D8D3E497DBA63C01E0",
+      "sha256": "3769FACC20090100B40B68836D8DEE24FB4A7D5321124AF6AAD2281F483DF98A",
       "silentArgs": "/S"
     },
     "icon": {
@@ -93,7 +93,7 @@
   {
     "id": "Rclone.Rclone",
     "name": "Rclone",
-    "version": "1.76.0",
+    "version": "1.76.1",
     "publisher": "Rclone",
     "description": "Rclone (\"rsync for cloud storage\") is a command-line program to sync files and directories to and from different cloud storage providers.",
     "license": "MIT",
@@ -111,10 +111,10 @@
       "webdav"
     ],
     "installer": {
-      "url": "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-windows-amd64.zip",
+      "url": "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1-windows-amd64.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "8B4FD2737ADE4E70C057EF4A49DEB7CFFE94B0FB9D7587C189D149823F21A1DC",
+      "sha256": "DD427474E0CDB8BF1461C742340C893F153EC7BEDE92E5C1C80659248EC1DFA8",
       "silentArgs": ""
     },
     "icon": {
@@ -162,7 +162,7 @@
   {
     "id": "Syncthing.Syncthing",
     "name": "Syncthing",
-    "version": "2.1.7",
+    "version": "2.2.0",
     "publisher": "The Syncthing Authors",
     "description": "Open Source Continuous File Synchronization",
     "license": "MPL-2.0",
@@ -184,10 +184,10 @@
       "synchronization"
     ],
     "installer": {
-      "url": "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-windows-amd64-v2.1.7.zip",
+      "url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-windows-amd64-v2.2.0.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "3CE7DA770F546A8D02B65B2E7EE31F2A3B8B7C3F990EDE045590CCA4172ECFE1",
+      "sha256": "B1D231DE3656F3F0160F0CAC88C6652DA8E568827971A7B418B2C07DE3184315",
       "silentArgs": ""
     },
     "icon": {

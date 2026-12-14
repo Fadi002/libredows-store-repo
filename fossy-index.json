@@ -2,7 +2,7 @@
   {
     "id": "Brave.Brave",
     "name": "Brave",
-    "version": "158.1.100.62",
+    "version": "159.1.101.63",
     "category": "Browsers",
     "homepage": "https://brave.com/download",
     "icon": "icons/brave-brave.png"
@@ -10,7 +10,7 @@
   {
     "id": "LibreWolf.LibreWolf",
     "name": "LibreWolf",
-    "version": "161.0-1",
+    "version": "162.0-1",
     "category": "Browsers",
     "homepage": "https://librewolf.net/",
     "icon": "icons/librewolf-librewolf.ico"
@@ -18,7 +18,7 @@
   {
     "id": "Mozilla.Firefox",
     "name": "Mozilla Firefox (en-US)",
-    "version": "161.0.1",
+    "version": "162.0",
     "category": "Browsers",
     "homepage": "https://www.mozilla.org/firefox/",
     "icon": "icons/mozilla-firefox.ico"
@@ -26,7 +26,7 @@
   {
     "id": "UngoogledChromium.UngoogledChromium",
     "name": "Ungoogled Chromium",
-    "version": "158.0.8127.107-1.1",
+    "version": "159.0.8154.58-1.1",
     "category": "Browsers",
     "homepage": "https://github.com/ungoogled-software/ungoogled-chromium-windows",
     "icon": "icons/ungoogledchromium-ungoogledchromium.png"
@@ -50,7 +50,7 @@
   {
     "id": "Jitsi.Meet",
     "name": "Jitsi Meet",
-    "version": "2026.10.0",
+    "version": "2026.12.1",
     "category": "Communication",
     "homepage": "https://jitsi.org/",
     "icon": "icons/jitsi-meet.png"
@@ -58,7 +58,7 @@
   {
     "id": "Mattermost.MattermostDesktop",
     "name": "Mattermost",
-    "version": "6.4.1",
+    "version": "6.4.2",
     "category": "Communication",
     "homepage": "https://mattermost.com/apps/",
     "icon": "icons/mattermost-mattermostdesktop.png"
@@ -66,7 +66,7 @@
   {
     "id": "Mozilla.Thunderbird",
     "name": "Mozilla Thunderbird (en-US)",
-    "version": "161.0",
+    "version": "162.0",
     "category": "Communication",
     "homepage": "https://www.thunderbird.net/",
     "icon": "icons/mozilla-thunderbird.ico"
@@ -74,7 +74,7 @@
   {
     "id": "RocketChat.RocketChat",
     "name": "Rocket.Chat",
-    "version": "4.19.5",
+    "version": "4.20.0",
     "category": "Communication",
     "homepage": "https://rocket.chat/",
     "icon": "icons/rocketchat-rocketchat.png"
@@ -82,7 +82,7 @@
   {
     "id": "BlenderFoundation.Blender",
     "name": "blender",
-    "version": "5.3.0",
+    "version": "5.3.1",
     "category": "Design",
     "homepage": "",
     "icon": ""
@@ -170,7 +170,7 @@
   {
     "id": "GitHub.GitHubDesktop",
     "name": "GitHub Desktop",
-    "version": "3.7.2",
+    "version": "4.0.0",
     "category": "Development",
     "homepage": "https://github.com/apps/desktop",
     "icon": "icons/github-githubdesktop.png"
@@ -178,7 +178,7 @@
   {
     "id": "GoLang.Go",
     "name": "Go Programming Language",
-    "version": "1.27.4",
+    "version": "1.27.5",
     "category": "Development",
     "homepage": "https://go.dev/dl/",
     "icon": "icons/golang-go.png"
@@ -210,7 +210,7 @@
   {
     "id": "OpenJS.NodeJS.LTS",
     "name": "Node.js (LTS)",
-    "version": "26.14.0",
+    "version": "26.15.0",
     "category": "Development",
     "homepage": "https://nodejs.org/",
     "icon": "icons/openjs-nodejs-lts.png"
@@ -226,7 +226,7 @@
   {
     "id": "Python.Python",
     "name": "Python 3.15",
-    "version": "3.15.2",
+    "version": "3.15.3",
     "category": "Development",
     "homepage": "https://www.python.org/",
     "icon": "icons/python-python.ico"
@@ -242,7 +242,7 @@
   {
     "id": "astral-sh.uv",
     "name": "uv",
-    "version": "0.13.13",
+    "version": "0.13.15",
     "category": "Development",
     "homepage": "https://github.com/astral-sh/uv",
     "icon": "icons/astral-sh-uv.png"
@@ -266,7 +266,7 @@
   {
     "id": "yt-dlp.yt-dlp",
     "name": "yt-dlp",
-    "version": "2026.12.06",
+    "version": "2026.12.12",
     "category": "Development",
     "homepage": "https://github.com/yt-dlp/yt-dlp",
     "icon": "icons/yt-dlp-yt-dlp.png"
@@ -274,7 +274,7 @@
   {
     "id": "LocalSend.LocalSend",
     "name": "LocalSend",
-    "version": "1.19.0",
+    "version": "1.19.1",
     "category": "File Sharing",
     "homepage": "https://localsend.org/",
     "icon": "icons/localsend-localsend.png"
@@ -298,7 +298,7 @@
   {
     "id": "Rclone.Rclone",
     "name": "Rclone",
-    "version": "1.76.0",
+    "version": "1.76.1",
     "category": "File Sharing",
     "homepage": "https://rclone.org/",
     "icon": "icons/rclone-rclone.png"
@@ -314,7 +314,7 @@
   {
     "id": "Syncthing.Syncthing",
     "name": "Syncthing",
-    "version": "2.1.7",
+    "version": "2.2.0",
     "category": "File Sharing",
     "homepage": "https://github.com/syncthing/syncthing",
     "icon": "icons/syncthing-syncthing.png"
@@ -370,7 +370,7 @@
   {
     "id": "clsid2.mpc-hc",
     "name": "MPC-HC",
-    "version": "2.8.5",
+    "version": "2.8.6",
     "category": "Media",
     "homepage": "https://github.com/clsid2/mpc-hc",
     "icon": "icons/clsid2-mpc-hc.png"
@@ -418,7 +418,7 @@
   {
     "id": "AppFlowy.AppFlowy",
     "name": "AppFlowy",
-    "version": "0.15.2",
+    "version": "0.15.3",
     "category": "Productivity",
     "homepage": "https://github.com/AppFlowy-IO/AppFlowy",
     "icon": "icons/appflowy-appflowy.png"
@@ -450,7 +450,7 @@
   {
     "id": "StandardNotes.StandardNotes",
     "name": "Standard Notes",
-    "version": "3.202.0",
+    "version": "3.203.0",
     "category": "Productivity",
     "homepage": "https://standardnotes.com/",
     "icon": "icons/standardnotes-standardnotes.png"
@@ -458,7 +458,7 @@
   {
     "id": "Bitwarden.Bitwarden",
     "name": "Bitwarden",
-    "version": "2026.11.0",
+    "version": "2026.11.1",
     "category": "Security",
     "homepage": "https://bitwarden.com/",
     "icon": "icons/bitwarden-bitwarden.png"
@@ -506,7 +506,7 @@
   {
     "id": "Henry++.simplewall",
     "name": "simplewall",
-    "version": "3.8.7",
+    "version": "3.9.2.1",
     "category": "Security",
     "homepage": "https://github.com/henrypp/simplewall/releases/tag/v.3.8.7",
     "icon": "icons/henry-simplewall.jpg"
@@ -538,7 +538,7 @@
   {
     "id": "Balena.Etcher",
     "name": "balenaEtcher",
-    "version": "2.1.9",
+    "version": "2.1.12",
     "category": "Utilities",
     "homepage": "https://etcher.balena.io/",
     "icon": "icons/balena-etcher.png"
@@ -578,7 +578,7 @@
   {
     "id": "cURL.cURL",
     "name": "cURL",
-    "version": "8.23.0.11",
+    "version": "8.24.0.1",
     "category": "Utilities",
     "homepage": "https://curl.se/",
     "icon": "icons/curl-curl.ico"
@@ -610,7 +610,7 @@
   {
     "id": "Microsoft.PowerShell",
     "name": "PowerShell",
-    "version": "7.7.0.0",
+    "version": "7.7.1.0",
     "category": "Utilities",
     "homepage": "https://microsoft.com/PowerShell",
     "icon": "icons/microsoft-powershell.png"
@@ -658,7 +658,7 @@
   {
     "id": "WinSCP.WinSCP",
     "name": "WinSCP",
-    "version": "6.7.1",
+    "version": "6.7.2",
     "category": "Utilities",
     "homepage": "https://winscp.net/",
     "icon": "icons/winscp-winscp.ico"
@@ -669,6 +669,6 @@
     "version": "7.2.22",
     "category": "Virtualization",
     "homepage": "https://www.virtualbox.org/",
-    "icon": "icons/oracle-virtualbox.ico"
+    "icon": "icons/oracle-virtualbox.png"
   }
 ]
