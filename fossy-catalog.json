@@ -1,12 +1,12 @@
 {
   "version": "1.1",
-  "generated": "2026-12-14T18:03:45Z",
+  "generated": "2026-12-21T09:49:24Z",
   "total": 84,
   "apps": [
     {
       "id": "Brave.Brave",
       "name": "Brave",
-      "version": "159.1.101.63",
+      "version": "159.1.101.67",
       "publisher": "Brave Software Inc",
       "description": "Secure, Fast & Private Web Browser with Adblocker",
       "license": "MPL-2.0",
@@ -21,10 +21,10 @@
         "webpage"
       ],
       "installer": {
-        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.63/BraveBrowserStandaloneSilentSetup.exe",
+        "url": "https://github.com/brave/brave-browser/releases/download/v1.101.67/BraveBrowserStandaloneSilentSetup.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "0772F2E73E41DFEE649652A9303233667BE59C5B77BB4B4AB248CC8FBA2BB503",
+        "sha256": "6544386E14D53D54B4C029C4CE80D8C2F1EB74095DF029FEA5C8A1880AE6AF21",
         "silentArgs": "/S"
       },
       "icon": {
@@ -35,7 +35,7 @@
     {
       "id": "LibreWolf.LibreWolf",
       "name": "LibreWolf",
-      "version": "162.0-1",
+      "version": "162.0.1-1",
       "publisher": "LibreWolf",
       "description": "A custom version of Firefox, focused on privacy, security and freedom.",
       "license": "MPL-2.0",
@@ -53,10 +53,10 @@
         "webpage"
       ],
       "installer": {
-        "url": "https://dl.librewolf.net/librewolf/162.0-1/librewolf-162.0-1-windows-x86_64-setup.exe",
+        "url": "https://dl.librewolf.net/librewolf/162.0.1-1/librewolf-162.0.1-1-windows-x86_64-setup.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "575C1C1FEF1B6494FE093F7754F1E64D4CEDD4BD6D62EEE455620132A74B03A8",
+        "sha256": "DAC7D0B6AAB3E92C1DD3E7B4136AEBCE72798D3D7E4464B74107C19D737C91DF",
         "silentArgs": "/S"
       },
       "icon": {
@@ -67,7 +67,7 @@
     {
       "id": "Mozilla.Firefox",
       "name": "Mozilla Firefox (en-US)",
-      "version": "162.0",
+      "version": "162.0.1",
       "publisher": "Mozilla",
       "description": "Mozilla Firefox is free and open source software, built by a community of thousands from all over the world.",
       "license": "MPL-2.0",
@@ -84,10 +84,10 @@
         "webpage"
       ],
       "installer": {
-        "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0/win64/en-US/Firefox%20Setup%20162.0.exe",
+        "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/win64/en-US/Firefox%20Setup%20162.0.1.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "D39A510CB4C0053FF75619CD7EF2A26E6EB7CEA7F3B0BA1DCC441D2002431990",
+        "sha256": "BDDEB1A597F3019CB8229393C81B87E9E912F1A9B1DDD2989468BA7ED46BB4A9",
         "silentArgs": "/S /PreventRebootRequired=true"
       },
       "icon": {
@@ -98,7 +98,7 @@
     {
       "id": "UngoogledChromium.UngoogledChromium",
       "name": "Ungoogled Chromium",
-      "version": "159.0.8154.58-1.1",
+      "version": "159.0.8154.112-1.1",
       "publisher": "ungoogled-software",
       "description": "Windows packaging for ungoogled-chromium",
       "license": "BSD-3-Clause",
@@ -106,7 +106,7 @@
       "category": "Browsers",
       "tags": [],
       "installer": {
-        "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.58-1.1/ungoogled-chromium_159.0.8154.58-1.1_installer_x64.exe",
+        "url": "https://github.com/ungoogled-software/ungoogled-chromium-windows/releases/download/159.0.8154.112-1.1/ungoogled-chromium_159.0.8154.112-1.1_installer_x64.exe",
         "type": "exe",
         "architecture": "x64",
         "sha256": "",
@@ -153,7 +153,7 @@
     {
       "id": "Element.Element",
       "name": "Element",
-      "version": "1.12.36",
+      "version": "1.12.38",
       "publisher": "Element",
       "description": "Secure collaboration and messaging",
       "license": "AGPL-3.0-only or GPL-3.0-only",
@@ -177,10 +177,10 @@
         "talk"
       ],
       "installer": {
-        "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.36.exe",
+        "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.38.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "1EC8CFA2C027B1AB64F0D8408FAE995E9028BD123D0CC8806C9817DBC0084918",
+        "sha256": "3D27CC39E88BEC98048367401B92D344E33450D8DC19FD99AF63C8ECCE913725",
         "silentArgs": "--silent"
       },
       "icon": {
@@ -219,7 +219,7 @@
     {
       "id": "Mattermost.MattermostDesktop",
       "name": "Mattermost",
-      "version": "6.4.2",
+      "version": "6.4.3",
       "publisher": "Mattermost, Inc.",
       "description": "Access your Mattermost instance with your credentials using the desktop app",
       "license": "Apache-2.0",
@@ -237,10 +237,10 @@
         "working"
       ],
       "installer": {
-        "url": "https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-win-x64.msi",
+        "url": "https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-win-x64.msi",
         "type": "msi",
         "architecture": "x64",
-        "sha256": "D66EF5713EC09F11F3EC06A83E90C436026EB622353EC190468A28A2F113E786",
+        "sha256": "58071ACCBFCD0A504F269B34E9ADFC05243122570B4D9B44B03308010A53AF1A",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -571,7 +571,7 @@
     {
       "id": "DBeaver.DBeaver.Community",
       "name": "DBeaver",
-      "version": "26.3.0",
+      "version": "26.3.1",
       "publisher": "DBeaver Corp",
       "description": "Free Universal Database Tool",
       "license": "Apache-2.0",
@@ -596,10 +596,10 @@
         "tool"
       ],
       "installer": {
-        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.exe",
+        "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "F424AF7D2B86857F7AD5B10C070CA5260F8F6EF0D53196ED6433B1104630868D",
+        "sha256": "2A637E912596569340CACDC53D03BB1812E4B1265F4F33A5119D733FA204D4D2",
         "silentArgs": "/S"
       },
       "icon": {
@@ -635,7 +635,7 @@
     {
       "id": "GitHub.GitHubDesktop",
       "name": "GitHub Desktop",
-      "version": "4.0.0",
+      "version": "4.0.1",
       "publisher": "GitHub, Inc.",
       "description": "Focus on what matters instead of fighting with Git.",
       "license": "MIT",
@@ -646,10 +646,10 @@
         "github"
       ],
       "installer": {
-        "url": "https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktopSetup-x64.msi",
+        "url": "https://desktop.githubusercontent.com/releases/4.0.1-53be01da/GitHubDesktopSetup-x64.msi",
         "type": "wix",
         "architecture": "x64",
-        "sha256": "B382731B1BB897880BF4C09BB6892445A36E0829F8CA6588D2B2F7FD6799B9B5",
+        "sha256": "9B71B03B029F26265C7F9247BF2E6DF0FB2E12D1369AAB655708FF7E6901A3D0",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -780,7 +780,7 @@
     {
       "id": "OpenJS.NodeJS.LTS",
       "name": "Node.js (LTS)",
-      "version": "26.15.0",
+      "version": "26.15.1",
       "publisher": "Node.js Foundation",
       "description": "Run JavaScript Everywhere",
       "license": "MIT",
@@ -802,10 +802,10 @@
         "v8"
       ],
       "installer": {
-        "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi",
+        "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-x64.msi",
         "type": "msi",
         "architecture": "x64",
-        "sha256": "602CBDABC96EEE5791CE5240C335D93932787CE746D35A48016AC16DDD734CA4",
+        "sha256": "23756B66F3818EC4A8EEB205EB7088C9559B126444CB1F63351BBE9DCE78FF82",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -897,7 +897,7 @@
     {
       "id": "astral-sh.uv",
       "name": "uv",
-      "version": "0.13.15",
+      "version": "0.14.0",
       "publisher": "Astral Software Inc.",
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "license": "Apache-2.0 or MIT",
@@ -907,10 +907,10 @@
         "python"
       ],
       "installer": {
-        "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip",
         "type": "zip",
         "architecture": "x64",
-        "sha256": "ACD56D3AA1F34368C52F7F5D3230ABDF3E17F43247C396C0096821F5219B5C6C",
+        "sha256": "4599E5FCAB7F4EB1C1524C2EAD0A95F825971B5D32015CDC22477193B4B7E27F",
         "silentArgs": ""
       },
       "icon": {
@@ -952,7 +952,7 @@
     {
       "id": "WiresharkFoundation.Wireshark",
       "name": "Wireshark",
-      "version": "4.6.10",
+      "version": "5.0.1",
       "publisher": "The Wireshark developer community, https://www.wireshark.org",
       "description": "The world's most popular network protocol analyzer.",
       "license": "GPL-2.0",
@@ -968,10 +968,10 @@
         "traffic"
       ],
       "installer": {
-        "url": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.msi",
+        "url": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-5.0.1-x64.msi",
         "type": "wix",
         "architecture": "x64",
-        "sha256": "DBCFC374215C48F12F16BF059943BE59D1F17C68A22E58F7AB6D84C131B42006",
+        "sha256": "578E9E500028F9DDCAF641EE87A14013470E5251415D70F1B9657848DBE63955",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -1049,7 +1049,7 @@
     {
       "id": "Nextcloud.NextcloudDesktop",
       "name": "Nextcloud",
-      "version": "35.0.5",
+      "version": "35.0.6",
       "publisher": "Nextcloud GmbH",
       "description": "The Nextcloud Desktop Client is a tool to synchronize files from Nextcloud Server with your computer.",
       "license": "GPL-2.0",
@@ -1063,10 +1063,10 @@
         "utility"
       ],
       "installer": {
-        "url": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5-x64.msi",
+        "url": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.6/Nextcloud-35.0.6-x64.msi",
         "type": "msi",
         "architecture": "x64",
-        "sha256": "E9E5D62E902AC5F713D919C4F7D2615DE6E38B9C763603427E11E5A524242879",
+        "sha256": "5337D13D038B0C2002CD6A5E91E89248D0C4FA516DD2E1B1A25EA9E971B033A8",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -1300,7 +1300,7 @@
     {
       "id": "HandBrake.HandBrake",
       "name": "HandBrake",
-      "version": "1.11.2",
+      "version": "1.12.0",
       "publisher": "The HandBrake Team",
       "description": "HandBrake is a open-source tool, built by volunteers, for converting video from nearly any format to a selection of modern, widely supported codecs.",
       "license": "GPL-2.0",
@@ -1318,10 +1318,10 @@
         "video"
       ],
       "installer": {
-        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe",
+        "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "6BECB8E5A041941D5F2FD6FE83C66FC15B2B16190E2E79F5AD47EB4CD18DF8CD",
+        "sha256": "11935F48C0B8414C8FF944E3E24E19783980493522A0853F70E44F2E8BFDCA67",
         "silentArgs": "/S"
       },
       "icon": {
@@ -1332,7 +1332,7 @@
     {
       "id": "KDE.Kdenlive",
       "name": "Kdenlive",
-      "version": "26.08.3",
+      "version": "26.12.0",
       "publisher": "KDE e.V.",
       "description": "Free and Open Source Video Editor",
       "license": "GPL-3.0",
@@ -1351,10 +1351,10 @@
         "video-editor"
       ],
       "installer": {
-        "url": "https://download.kde.org/stable/kdenlive/26.08/windows/kdenlive-26.08.3.exe",
+        "url": "https://download.kde.org/stable/kdenlive/26.12/windows/kdenlive-26.12.0.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "1F4027F287C3066887B1C112664B10C4E71A6772914FD5EA41074DF429652186",
+        "sha256": "C6F868226A51D99ACFAE77A6F87E258BE07929099B2B6D004D7B289515E5FB8F",
         "silentArgs": "/S"
       },
       "icon": {
@@ -1389,7 +1389,7 @@
     {
       "id": "clsid2.mpc-hc",
       "name": "MPC-HC",
-      "version": "2.8.6",
+      "version": "2.8.7",
       "publisher": "MPC-HC Team",
       "description": "MPC-HC is an extremely light-weight, open source media player for Windows. It supports all common video and audio file formats available for playback.",
       "license": "GPL-3.0",
@@ -1409,10 +1409,10 @@
         "video-player"
       ],
       "installer": {
-        "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x64.exe",
+        "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.7/MPC-HC.2.8.7.x64.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "12163AEEC51D62F8A2FA24ABEA08FF4FA38B4030BCF558241953D944594F25A9",
+        "sha256": "FD08FC63AA583472B1CD36FF9A29029570B27A246D4B06DC0DD402D622DE72EF",
         "silentArgs": "/S"
       },
       "icon": {
@@ -1620,7 +1620,7 @@
     {
       "id": "Joplin.Joplin",
       "name": "Joplin",
-      "version": "3.7.24",
+      "version": "3.7.27",
       "publisher": "Laurent Cozic",
       "description": "Joplin is an open source note-taking app. Capture your thoughts and securely access them from any device.",
       "license": "AGPL-3.0-or-later",
@@ -1638,10 +1638,10 @@
         "todo"
       ],
       "installer": {
-        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe",
+        "url": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe",
         "type": "exe",
         "architecture": "x86",
-        "sha256": "9B528527BF24C4657C35052309437D2798C2AB38F80E32B66F0DEDB8DAEB3EC9",
+        "sha256": "B05FC4B5655FF0710163901B6753AB2DFF85AFBBFA95462B447AFE0AC995F947",
         "silentArgs": "/S"
       },
       "icon": {
@@ -1741,7 +1741,7 @@
     {
       "id": "Bitwarden.Bitwarden",
       "name": "Bitwarden",
-      "version": "2026.11.1",
+      "version": "2026.11.2",
       "publisher": "Bitwarden Inc.",
       "description": "A secure and free password manager for all of your devices.",
       "license": "GPL-3.0 or Bitwarden-1.0",
@@ -1759,10 +1759,10 @@
         "vault"
       ],
       "installer": {
-        "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe",
+        "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-Installer-2026.11.2.exe",
         "type": "nullsoft",
         "architecture": "x64",
-        "sha256": "371B83D99A8351B1FF3AB017B464C822947B39F2D49E6518734CD37D2C85953B",
+        "sha256": "65157DEA2E151991DEF58700D8CCD0728D10873C84867C9D4A54319403CB81CA",
         "silentArgs": "/S"
       },
       "icon": {
@@ -1773,7 +1773,7 @@
     {
       "id": "Cryptomator.Cryptomator",
       "name": "Cryptomator",
-      "version": "1.19.7",
+      "version": "1.20.0",
       "publisher": "Skymatic GmbH",
       "description": "Encryption made easy and optimized for the cloud",
       "license": "GPL-3.0",
@@ -1788,10 +1788,10 @@
         "security"
       ],
       "installer": {
-        "url": "https://github.com/cryptomator/cryptomator/releases/download/1.19.7/Cryptomator-1.19.7-x64.msi",
+        "url": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-x64.msi",
         "type": "msi",
         "architecture": "x64",
-        "sha256": "E8079987C521549ED32CA37DB2480417F31824EF847771428590F01C9E2442F5",
+        "sha256": "BA16356A130B16308FEBCB1CC359A9715BD75259DD9D6D1555F30AB1B0C6686B",
         "silentArgs": "/quiet /norestart"
       },
       "icon": {
@@ -2212,7 +2212,7 @@
     {
       "id": "cURL.cURL",
       "name": "cURL",
-      "version": "8.24.0.1",
+      "version": "8.24.0.3",
       "publisher": "curl",
       "description": "Command line tool and library for transferring data with URLs",
       "license": "Freeware",
@@ -2220,10 +2220,10 @@
       "category": "Utilities",
       "tags": [],
       "installer": {
-        "url": "https://curl.se/windows/dl-8.24.0_1/curl-8.24.0_1-win64-mingw.zip",
+        "url": "https://curl.se/windows/dl-8.24.0_3/curl-8.24.0_3-win64-mingw.zip",
         "type": "zip",
         "architecture": "x64",
-        "sha256": "12EBCFB9D525207A0857BEBBAA06E7D5864CCE0C862EA8B26AAA58EE70698D4A",
+        "sha256": "BB0C8B1CFD86738EC66486A307F03B3CDEB0EC22483136E108816A391D5840A5",
         "silentArgs": ""
       },
       "icon": {
@@ -2545,7 +2545,7 @@
     {
       "id": "Oracle.VirtualBox",
       "name": "Oracle VirtualBox",
-      "version": "7.2.22",
+      "version": "7.2.24",
       "publisher": "Oracle and/or its affiliates",
       "description": "VirtualBox is a general-purpose full virtualization software for x86_64 hardware (with version 7.1 additionally for macOS/Arm), targeted at laptop, desktop, server and embedded use.",
       "license": "GPL-3.0-only",
@@ -2558,14 +2558,14 @@
         "virtualization"
       ],
       "installer": {
-        "url": "https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe",
+        "url": "https://download.virtualbox.org/virtualbox/7.2.24/VirtualBox-7.2.24-175303-Win.exe",
         "type": "exe",
         "architecture": "x64",
-        "sha256": "AFD0FF1656CBE04ED88CE619594AE021419D97CCE89FA9BDC443E9A963F1713F",
+        "sha256": "689CE8E01977EBBC083FF2B7BA330F827D96E4A2D571738EF7882EDF2A454BB5",
         "silentArgs": "--silent"
       },
       "icon": {
-        "file": "icons/oracle-virtualbox.png",
+        "file": "icons/oracle-virtualbox.ico",
         "url": "https://icons.duckduckgo.com/ip3/www.virtualbox.org.ico"
       }
     }

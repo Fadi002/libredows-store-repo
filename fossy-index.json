@@ -2,7 +2,7 @@
   {
     "id": "Brave.Brave",
     "name": "Brave",
-    "version": "159.1.101.63",
+    "version": "159.1.101.67",
     "category": "Browsers",
     "homepage": "https://brave.com/download",
     "icon": "icons/brave-brave.png"
@@ -10,7 +10,7 @@
   {
     "id": "LibreWolf.LibreWolf",
     "name": "LibreWolf",
-    "version": "162.0-1",
+    "version": "162.0.1-1",
     "category": "Browsers",
     "homepage": "https://librewolf.net/",
     "icon": "icons/librewolf-librewolf.ico"
@@ -18,7 +18,7 @@
   {
     "id": "Mozilla.Firefox",
     "name": "Mozilla Firefox (en-US)",
-    "version": "162.0",
+    "version": "162.0.1",
     "category": "Browsers",
     "homepage": "https://www.mozilla.org/firefox/",
     "icon": "icons/mozilla-firefox.ico"
@@ -26,7 +26,7 @@
   {
     "id": "UngoogledChromium.UngoogledChromium",
     "name": "Ungoogled Chromium",
-    "version": "159.0.8154.58-1.1",
+    "version": "159.0.8154.112-1.1",
     "category": "Browsers",
     "homepage": "https://github.com/ungoogled-software/ungoogled-chromium-windows",
     "icon": "icons/ungoogledchromium-ungoogledchromium.png"
@@ -42,7 +42,7 @@
   {
     "id": "Element.Element",
     "name": "Element",
-    "version": "1.12.36",
+    "version": "1.12.38",
     "category": "Communication",
     "homepage": "https://element.io/download",
     "icon": "icons/element-element.png"
@@ -58,7 +58,7 @@
   {
     "id": "Mattermost.MattermostDesktop",
     "name": "Mattermost",
-    "version": "6.4.2",
+    "version": "6.4.3",
     "category": "Communication",
     "homepage": "https://mattermost.com/apps/",
     "icon": "icons/mattermost-mattermostdesktop.png"
@@ -154,7 +154,7 @@
   {
     "id": "DBeaver.DBeaver.Community",
     "name": "DBeaver",
-    "version": "26.3.0",
+    "version": "26.3.1",
     "category": "Development",
     "homepage": "https://dbeaver.io/download/",
     "icon": "icons/dbeaver-dbeaver-community.png"
@@ -170,7 +170,7 @@
   {
     "id": "GitHub.GitHubDesktop",
     "name": "GitHub Desktop",
-    "version": "4.0.0",
+    "version": "4.0.1",
     "category": "Development",
     "homepage": "https://github.com/apps/desktop",
     "icon": "icons/github-githubdesktop.png"
@@ -210,7 +210,7 @@
   {
     "id": "OpenJS.NodeJS.LTS",
     "name": "Node.js (LTS)",
-    "version": "26.15.0",
+    "version": "26.15.1",
     "category": "Development",
     "homepage": "https://nodejs.org/",
     "icon": "icons/openjs-nodejs-lts.png"
@@ -242,7 +242,7 @@
   {
     "id": "astral-sh.uv",
     "name": "uv",
-    "version": "0.13.15",
+    "version": "0.14.0",
     "category": "Development",
     "homepage": "https://github.com/astral-sh/uv",
     "icon": "icons/astral-sh-uv.png"
@@ -258,7 +258,7 @@
   {
     "id": "WiresharkFoundation.Wireshark",
     "name": "Wireshark",
-    "version": "4.6.10",
+    "version": "5.0.1",
     "category": "Development",
     "homepage": "https://www.wireshark.org/",
     "icon": "icons/wiresharkfoundation-wireshark.ico"
@@ -282,7 +282,7 @@
   {
     "id": "Nextcloud.NextcloudDesktop",
     "name": "Nextcloud",
-    "version": "35.0.5",
+    "version": "35.0.6",
     "category": "File Sharing",
     "homepage": "https://nextcloud.com/",
     "icon": "icons/nextcloud-nextclouddesktop.png"
@@ -346,7 +346,7 @@
   {
     "id": "HandBrake.HandBrake",
     "name": "HandBrake",
-    "version": "1.11.2",
+    "version": "1.12.0",
     "category": "Media",
     "homepage": "https://handbrake.fr/",
     "icon": "icons/handbrake-handbrake.png"
@@ -354,7 +354,7 @@
   {
     "id": "KDE.Kdenlive",
     "name": "Kdenlive",
-    "version": "26.08.3",
+    "version": "26.12.0",
     "category": "Media",
     "homepage": "https://kdenlive.org/",
     "icon": "icons/kde-kdenlive.png"
@@ -370,7 +370,7 @@
   {
     "id": "clsid2.mpc-hc",
     "name": "MPC-HC",
-    "version": "2.8.6",
+    "version": "2.8.7",
     "category": "Media",
     "homepage": "https://github.com/clsid2/mpc-hc",
     "icon": "icons/clsid2-mpc-hc.png"
@@ -426,7 +426,7 @@
   {
     "id": "Joplin.Joplin",
     "name": "Joplin",
-    "version": "3.7.24",
+    "version": "3.7.27",
     "category": "Productivity",
     "homepage": "https://joplinapp.org/",
     "icon": "icons/joplin-joplin.png"
@@ -458,7 +458,7 @@
   {
     "id": "Bitwarden.Bitwarden",
     "name": "Bitwarden",
-    "version": "2026.11.1",
+    "version": "2026.11.2",
     "category": "Security",
     "homepage": "https://bitwarden.com/",
     "icon": "icons/bitwarden-bitwarden.png"
@@ -466,7 +466,7 @@
   {
     "id": "Cryptomator.Cryptomator",
     "name": "Cryptomator",
-    "version": "1.19.7",
+    "version": "1.20.0",
     "category": "Security",
     "homepage": "https://cryptomator.org/",
     "icon": "icons/cryptomator-cryptomator.png"
@@ -578,7 +578,7 @@
   {
     "id": "cURL.cURL",
     "name": "cURL",
-    "version": "8.24.0.1",
+    "version": "8.24.0.3",
     "category": "Utilities",
     "homepage": "https://curl.se/",
     "icon": "icons/curl-curl.ico"
@@ -666,9 +666,9 @@
   {
     "id": "Oracle.VirtualBox",
     "name": "Oracle VirtualBox",
-    "version": "7.2.22",
+    "version": "7.2.24",
     "category": "Virtualization",
     "homepage": "https://www.virtualbox.org/",
-    "icon": "icons/oracle-virtualbox.png"
+    "icon": "icons/oracle-virtualbox.ico"
   }
 ]

@@ -2,7 +2,7 @@
   {
     "id": "Bitwarden.Bitwarden",
     "name": "Bitwarden",
-    "version": "2026.11.1",
+    "version": "2026.11.2",
     "publisher": "Bitwarden Inc.",
     "description": "A secure and free password manager for all of your devices.",
     "license": "GPL-3.0 or Bitwarden-1.0",
@@ -20,10 +20,10 @@
       "vault"
     ],
     "installer": {
-      "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe",
+      "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-Installer-2026.11.2.exe",
       "type": "nullsoft",
       "architecture": "x64",
-      "sha256": "371B83D99A8351B1FF3AB017B464C822947B39F2D49E6518734CD37D2C85953B",
+      "sha256": "65157DEA2E151991DEF58700D8CCD0728D10873C84867C9D4A54319403CB81CA",
       "silentArgs": "/S"
     },
     "icon": {
@@ -34,7 +34,7 @@
   {
     "id": "Cryptomator.Cryptomator",
     "name": "Cryptomator",
-    "version": "1.19.7",
+    "version": "1.20.0",
     "publisher": "Skymatic GmbH",
     "description": "Encryption made easy and optimized for the cloud",
     "license": "GPL-3.0",
@@ -49,10 +49,10 @@
       "security"
     ],
     "installer": {
-      "url": "https://github.com/cryptomator/cryptomator/releases/download/1.19.7/Cryptomator-1.19.7-x64.msi",
+      "url": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-x64.msi",
       "type": "msi",
       "architecture": "x64",
-      "sha256": "E8079987C521549ED32CA37DB2480417F31824EF847771428590F01C9E2442F5",
+      "sha256": "BA16356A130B16308FEBCB1CC359A9715BD75259DD9D6D1555F30AB1B0C6686B",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {

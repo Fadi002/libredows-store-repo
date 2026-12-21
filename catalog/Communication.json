@@ -2,7 +2,7 @@
   {
     "id": "Element.Element",
     "name": "Element",
-    "version": "1.12.36",
+    "version": "1.12.38",
     "publisher": "Element",
     "description": "Secure collaboration and messaging",
     "license": "AGPL-3.0-only or GPL-3.0-only",
@@ -26,10 +26,10 @@
       "talk"
     ],
     "installer": {
-      "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.36.exe",
+      "url": "https://packages.element.io/desktop/install/win32/x64/Element%20Setup%201.12.38.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "1EC8CFA2C027B1AB64F0D8408FAE995E9028BD123D0CC8806C9817DBC0084918",
+      "sha256": "3D27CC39E88BEC98048367401B92D344E33450D8DC19FD99AF63C8ECCE913725",
       "silentArgs": "--silent"
     },
     "icon": {
@@ -68,7 +68,7 @@
   {
     "id": "Mattermost.MattermostDesktop",
     "name": "Mattermost",
-    "version": "6.4.2",
+    "version": "6.4.3",
     "publisher": "Mattermost, Inc.",
     "description": "Access your Mattermost instance with your credentials using the desktop app",
     "license": "Apache-2.0",
@@ -86,10 +86,10 @@
       "working"
     ],
     "installer": {
-      "url": "https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-win-x64.msi",
+      "url": "https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-win-x64.msi",
       "type": "msi",
       "architecture": "x64",
-      "sha256": "D66EF5713EC09F11F3EC06A83E90C436026EB622353EC190468A28A2F113E786",
+      "sha256": "58071ACCBFCD0A504F269B34E9ADFC05243122570B4D9B44B03308010A53AF1A",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {

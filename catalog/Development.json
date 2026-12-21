@@ -2,7 +2,7 @@
   {
     "id": "DBeaver.DBeaver.Community",
     "name": "DBeaver",
-    "version": "26.3.0",
+    "version": "26.3.1",
     "publisher": "DBeaver Corp",
     "description": "Free Universal Database Tool",
     "license": "Apache-2.0",
@@ -27,10 +27,10 @@
       "tool"
     ],
     "installer": {
-      "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.exe",
+      "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.1/dbeaver-ce-26.3.1-windows-x86_64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "F424AF7D2B86857F7AD5B10C070CA5260F8F6EF0D53196ED6433B1104630868D",
+      "sha256": "2A637E912596569340CACDC53D03BB1812E4B1265F4F33A5119D733FA204D4D2",
       "silentArgs": "/S"
     },
     "icon": {
@@ -66,7 +66,7 @@
   {
     "id": "GitHub.GitHubDesktop",
     "name": "GitHub Desktop",
-    "version": "4.0.0",
+    "version": "4.0.1",
     "publisher": "GitHub, Inc.",
     "description": "Focus on what matters instead of fighting with Git.",
     "license": "MIT",
@@ -77,10 +77,10 @@
       "github"
     ],
     "installer": {
-      "url": "https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktopSetup-x64.msi",
+      "url": "https://desktop.githubusercontent.com/releases/4.0.1-53be01da/GitHubDesktopSetup-x64.msi",
       "type": "wix",
       "architecture": "x64",
-      "sha256": "B382731B1BB897880BF4C09BB6892445A36E0829F8CA6588D2B2F7FD6799B9B5",
+      "sha256": "9B71B03B029F26265C7F9247BF2E6DF0FB2E12D1369AAB655708FF7E6901A3D0",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -211,7 +211,7 @@
   {
     "id": "OpenJS.NodeJS.LTS",
     "name": "Node.js (LTS)",
-    "version": "26.15.0",
+    "version": "26.15.1",
     "publisher": "Node.js Foundation",
     "description": "Run JavaScript Everywhere",
     "license": "MIT",
@@ -233,10 +233,10 @@
       "v8"
     ],
     "installer": {
-      "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi",
+      "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-x64.msi",
       "type": "msi",
       "architecture": "x64",
-      "sha256": "602CBDABC96EEE5791CE5240C335D93932787CE746D35A48016AC16DDD734CA4",
+      "sha256": "23756B66F3818EC4A8EEB205EB7088C9559B126444CB1F63351BBE9DCE78FF82",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {
@@ -328,7 +328,7 @@
   {
     "id": "astral-sh.uv",
     "name": "uv",
-    "version": "0.13.15",
+    "version": "0.14.0",
     "publisher": "Astral Software Inc.",
     "description": "An extremely fast Python package and project manager, written in Rust.",
     "license": "Apache-2.0 or MIT",
@@ -338,10 +338,10 @@
       "python"
     ],
     "installer": {
-      "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "ACD56D3AA1F34368C52F7F5D3230ABDF3E17F43247C396C0096821F5219B5C6C",
+      "sha256": "4599E5FCAB7F4EB1C1524C2EAD0A95F825971B5D32015CDC22477193B4B7E27F",
       "silentArgs": ""
     },
     "icon": {
@@ -383,7 +383,7 @@
   {
     "id": "WiresharkFoundation.Wireshark",
     "name": "Wireshark",
-    "version": "4.6.10",
+    "version": "5.0.1",
     "publisher": "The Wireshark developer community, https://www.wireshark.org",
     "description": "The world's most popular network protocol analyzer.",
     "license": "GPL-2.0",
@@ -399,10 +399,10 @@
       "traffic"
     ],
     "installer": {
-      "url": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.msi",
+      "url": "https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-5.0.1-x64.msi",
       "type": "wix",
       "architecture": "x64",
-      "sha256": "DBCFC374215C48F12F16BF059943BE59D1F17C68A22E58F7AB6D84C131B42006",
+      "sha256": "578E9E500028F9DDCAF641EE87A14013470E5251415D70F1B9657848DBE63955",
       "silentArgs": "/quiet /norestart"
     },
     "icon": {

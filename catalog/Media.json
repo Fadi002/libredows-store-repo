@@ -37,7 +37,7 @@
   {
     "id": "HandBrake.HandBrake",
     "name": "HandBrake",
-    "version": "1.11.2",
+    "version": "1.12.0",
     "publisher": "The HandBrake Team",
     "description": "HandBrake is a open-source tool, built by volunteers, for converting video from nearly any format to a selection of modern, widely supported codecs.",
     "license": "GPL-2.0",
@@ -55,10 +55,10 @@
       "video"
     ],
     "installer": {
-      "url": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.exe",
+      "url": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0-x86_64-Win_GUI.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "6BECB8E5A041941D5F2FD6FE83C66FC15B2B16190E2E79F5AD47EB4CD18DF8CD",
+      "sha256": "11935F48C0B8414C8FF944E3E24E19783980493522A0853F70E44F2E8BFDCA67",
       "silentArgs": "/S"
     },
     "icon": {
@@ -69,7 +69,7 @@
   {
     "id": "KDE.Kdenlive",
     "name": "Kdenlive",
-    "version": "26.08.3",
+    "version": "26.12.0",
     "publisher": "KDE e.V.",
     "description": "Free and Open Source Video Editor",
     "license": "GPL-3.0",
@@ -88,10 +88,10 @@
       "video-editor"
     ],
     "installer": {
-      "url": "https://download.kde.org/stable/kdenlive/26.08/windows/kdenlive-26.08.3.exe",
+      "url": "https://download.kde.org/stable/kdenlive/26.12/windows/kdenlive-26.12.0.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "1F4027F287C3066887B1C112664B10C4E71A6772914FD5EA41074DF429652186",
+      "sha256": "C6F868226A51D99ACFAE77A6F87E258BE07929099B2B6D004D7B289515E5FB8F",
       "silentArgs": "/S"
     },
     "icon": {
@@ -126,7 +126,7 @@
   {
     "id": "clsid2.mpc-hc",
     "name": "MPC-HC",
-    "version": "2.8.6",
+    "version": "2.8.7",
     "publisher": "MPC-HC Team",
     "description": "MPC-HC is an extremely light-weight, open source media player for Windows. It supports all common video and audio file formats available for playback.",
     "license": "GPL-3.0",
@@ -146,10 +146,10 @@
       "video-player"
     ],
     "installer": {
-      "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.6/MPC-HC.2.8.6.x64.exe",
+      "url": "https://github.com/clsid2/mpc-hc/releases/download/2.8.7/MPC-HC.2.8.7.x64.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "12163AEEC51D62F8A2FA24ABEA08FF4FA38B4030BCF558241953D944594F25A9",
+      "sha256": "FD08FC63AA583472B1CD36FF9A29029570B27A246D4B06DC0DD402D622DE72EF",
       "silentArgs": "/S"
     },
     "icon": {

@@ -2,7 +2,7 @@
   {
     "id": "Oracle.VirtualBox",
     "name": "Oracle VirtualBox",
-    "version": "7.2.22",
+    "version": "7.2.24",
     "publisher": "Oracle and/or its affiliates",
     "description": "VirtualBox is a general-purpose full virtualization software for x86_64 hardware (with version 7.1 additionally for macOS/Arm), targeted at laptop, desktop, server and embedded use.",
     "license": "GPL-3.0-only",
@@ -15,14 +15,14 @@
       "virtualization"
     ],
     "installer": {
-      "url": "https://download.virtualbox.org/virtualbox/7.2.22/VirtualBox-7.2.22-175245-Win.exe",
+      "url": "https://download.virtualbox.org/virtualbox/7.2.24/VirtualBox-7.2.24-175303-Win.exe",
       "type": "exe",
       "architecture": "x64",
-      "sha256": "AFD0FF1656CBE04ED88CE619594AE021419D97CCE89FA9BDC443E9A963F1713F",
+      "sha256": "689CE8E01977EBBC083FF2B7BA330F827D96E4A2D571738EF7882EDF2A454BB5",
       "silentArgs": "--silent"
     },
     "icon": {
-      "file": "icons/oracle-virtualbox.png",
+      "file": "icons/oracle-virtualbox.ico",
       "url": "https://icons.duckduckgo.com/ip3/www.virtualbox.org.ico"
     }
   }

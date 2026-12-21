@@ -203,7 +203,7 @@
   {
     "id": "cURL.cURL",
     "name": "cURL",
-    "version": "8.24.0.1",
+    "version": "8.24.0.3",
     "publisher": "curl",
     "description": "Command line tool and library for transferring data with URLs",
     "license": "Freeware",
@@ -211,10 +211,10 @@
     "category": "Utilities",
     "tags": [],
     "installer": {
-      "url": "https://curl.se/windows/dl-8.24.0_1/curl-8.24.0_1-win64-mingw.zip",
+      "url": "https://curl.se/windows/dl-8.24.0_3/curl-8.24.0_3-win64-mingw.zip",
       "type": "zip",
       "architecture": "x64",
-      "sha256": "12EBCFB9D525207A0857BEBBAA06E7D5864CCE0C862EA8B26AAA58EE70698D4A",
+      "sha256": "BB0C8B1CFD86738EC66486A307F03B3CDEB0EC22483136E108816A391D5840A5",
       "silentArgs": ""
     },
     "icon": {
